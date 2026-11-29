@@ -1,0 +1,142 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(() => {
+  const key = "repopulse-ai-theme";
+  const root = document.documentElement;
+  try {
+    if (localStorage.getItem(key) === "light") root.dataset.theme = "light";
+  } catch {
+    // Storage can be unavailable in private browsing.
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("theme-switch");
+    const updateLabel = () => {
+      button.textContent = root.dataset.theme === "light" ? "Dark theme" : "Light theme";
+    };
+    updateLabel();
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+      updateLabel();
+      try {
+        localStorage.setItem(key, root.dataset.theme);
+      } catch {
+        // The selected theme still applies for this page.
+      }
+    });
+  });
+})();
+</script>
+<title>29 November 2026 | RepoPulse AI</title><style>:root{color-scheme:dark;--ink:#ecf2e8;--muted:#b0bfb3;--line:#34473e;--paper:#111c18;--accent:#ffb18e;--surface:#26392f;--tag:#c6ddc8;font:16px/1.5 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+:root[data-theme="light"]{color-scheme:light;--ink:#1b302c;--muted:#53665e;--line:#d9dfd4;--paper:#f8f8f1;--accent:#ad442e;--surface:#e3ebdf;--tag:#365548}
+*{box-sizing:border-box}body,figure,ol,ul,h1,h2,p{margin:0}ol,ul{padding:0;list-style:none}.wrap{width:min(1120px,91%);margin:auto}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid #bf614b;outline-offset:4px}
+header{border-bottom:1px solid var(--line)}.mast,.brand,nav,.meta,.sectionhead,.sectionhead h2{display:flex;align-items:center}.mast,.sectionhead{justify-content:space-between}
+.mast{min-height:72px}.brand{gap:.4rem;font-size:1.23rem;font-weight:780;letter-spacing:-.055em;text-decoration:none}.brand b{font-size:.7em;color:var(--accent)}
+.brand em{display:grid;place-items:center;width:32px;height:32px;margin-right:.15rem;border-radius:9px;color:#f4bd8e;background:#25443b;font:700 30px/1 Georgia,serif}
+nav{gap:1.4rem}nav a{font-size:.88rem;text-decoration:none}nav a:hover,h2 a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:8%;align-items:center;padding:clamp(2.2rem,6vw,5rem) 0}
+.edition,figcaption,.rank,.sectionhead>span,.row small,.meta,.bars b{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.edition,figcaption{text-transform:uppercase;letter-spacing:.11em;font-size:.72rem;font-weight:650}.edition{color:var(--accent)}h1{font:500 clamp(3rem,6.5vw,5.7rem)/.96 "Instrument Serif",Georgia,serif;letter-spacing:-.058em;margin:.8rem 0 1rem}h1 em{color:var(--accent)}.intro p,.row p{color:var(--muted)}
+figure{background:#193832;color:#f6f5e9;padding:clamp(1.3rem,3vw,2.3rem);border-radius:1.3rem}figcaption{color:#f2cca5;margin-bottom:1.1rem}
+.bars{display:grid;gap:.75rem}.bars li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 5ch;align-items:center;gap:.75rem;font-size:.8rem}.bars li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bars b{text-align:right}.bars i{height:7px;background:#355149;border-radius:8px}.bars i:before{content:"";display:block;width:var(--width);height:100%;background:#ebb88e;border-radius:inherit}
+.sectionhead{gap:.7rem;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:1rem}.sectionhead h2,#archive h2{font:500 2rem/1.15 Georgia,serif;letter-spacing:-.045em}.sectionhead h2 small{font:600 .78rem/1.8 system-ui;background:var(--surface);margin-left:.6rem;padding:0 .55rem;border-radius:20px}.sectionhead>span,.meta{font-size:.75rem;color:var(--muted)}
+.row{display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:1.2rem;align-items:start;padding:1.45rem 0;border-bottom:1px solid var(--line)}.rank{color:var(--muted);font-size:1rem;padding-top:.2rem}.row:first-child .rank{color:var(--accent)}.project{overflow-wrap:anywhere}.project>small{color:var(--muted)}.row h2{font-size:1.4rem;letter-spacing:-.035em;line-height:1.3}.row h2 a{text-decoration:none}.row h2 a:hover{text-decoration:underline}.row h2 span{font-size:.75em;color:var(--accent)}.row p{margin:.4rem 0 .65rem;max-width:75ch}.meta{gap:.7rem;flex-wrap:wrap}.meta b{background:var(--surface);color:var(--tag);border-radius:5px;padding:.12rem .45rem;font-weight:500}.row strong{text-align:right;font-size:1.25rem;font-variant-numeric:tabular-nums}.row strong span{color:var(--accent)}.row strong small{display:block;font-size:.68rem;font-weight:400;color:var(--muted)}
+#archive{padding:2.5rem 0}#archive ul{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}#archive a{display:block;background:var(--surface);padding:.45rem .85rem;border-radius:6px}footer{padding:1rem 0 2rem;border-top:1px solid var(--line);font-size:.85rem}
+@media(max-width:720px){.intro{grid-template-columns:1fr;gap:1.6rem}.mast{min-height:60px}.row{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}.row strong{font-size:1rem}.sectionhead{align-items:start}.bars li{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 5ch}.meta{gap:.4rem}}
+
+#theme-switch{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2rem;padding:.45rem .8rem;font:600 .82rem/1.4 system-ui;cursor:pointer}
+#theme-switch:hover{border-color:var(--accent)}
+#theme-switch:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:470px){.mast{flex-wrap:wrap;gap:.5rem;padding:.65rem 0}nav{gap:.65rem}}
+</style></head>
+<body><header><div class="wrap mast"><a class="brand" href="../../"><em aria-hidden="true">∿</em> RepoPulse <b>AI</b></a>
+<nav aria-label="Main"><a href="../../">Latest</a><a href="#archive">Archive</a><button id="theme-switch" type="button" hidden>Light theme</button></nav></div></header>
+<main class="wrap"><section class="intro"><div><small class="edition">Daily edition · 29 November 2026</small>
+<h1>Top new <em>AI</em><br>repositories.</h1>
+<p>Fresh picks from the last 30 days, ranked by stars. Projects from the previous edition sit this one out.</p></div><figure><figcaption>Top five by stars</figcaption><ol class="bars"><li><span>agent-autoloop</span><i style="--width:100.00%"></i><b>6,811</b></li><li><span>exact</span><i style="--width:77.86%"></i><b>5,303</b></li><li><span>fast-anything</span><i style="--width:70.34%"></i><b>4,791</b></li><li><span>llm.asm</span><i style="--width:48.88%"></i><b>3,329</b></li><li><span>opengame</span><i style="--width:46.75%"></i><b>3,184</b></li></ol></figure></section>
+<section aria-label="Repository leaderboard"><div class="sectionhead"><h2>Leaderboard <small>20</small></h2><span>Updated 29 Nov 2026, 10:56 UTC</span></div><ol class="leaderboard"><li class="row"><span class="rank">01</span><div class="project">
+<small>KKKKhazix</small><h2><a href="https://github.com/KKKKhazix/agent-autoloop">agent-autoloop <span aria-hidden="true">↗</span></a></h2>
+<p>让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-03">03 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 6,811<small>GitHub stars</small></strong></li><li class="row"><span class="rank">02</span><div class="project">
+<small>expo</small><h2><a href="https://github.com/expo/exact">exact <span aria-hidden="true">↗</span></a></h2>
+<p>Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms. </p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-02">02 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 5,303<small>GitHub stars</small></strong></li><li class="row"><span class="rank">03</span><div class="project">
+<small>EL4CTEO</small><h2><a href="https://github.com/EL4CTEO/fast-anything">fast-anything <span aria-hidden="true">↗</span></a></h2>
+<p>Don&#x27;t rewrite it in Rust. Rewrite the 5% that&#x27;s slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-21">21 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 4,791<small>GitHub stars</small></strong></li><li class="row"><span class="rank">04</span><div class="project">
+<small>alesha-pro</small><h2><a href="https://github.com/alesha-pro/llm.asm">llm.asm <span aria-hidden="true">↗</span></a></h2>
+<p>Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-25">25 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 3,329<small>GitHub stars</small></strong></li><li class="row"><span class="rank">05</span><div class="project">
+<small>nexu-io</small><h2><a href="https://github.com/nexu-io/opengame">opengame <span aria-hidden="true">↗</span></a></h2>
+<p>The Super Game Agent — the Unity &amp; Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D &amp; mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-25">25 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 3,184<small>GitHub stars</small></strong></li><li class="row"><span class="rank">06</span><div class="project">
+<small>sybil-solutions</small><h2><a href="https://github.com/sybil-solutions/inference-optimisation-skill">inference-optimisation-skill <span aria-hidden="true">↗</span></a></h2>
+<p>Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-16">16 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,936<small>GitHub stars</small></strong></li><li class="row"><span class="rank">07</span><div class="project">
+<small>pierridotite</small><h2><a href="https://github.com/pierridotite/mobile-agent-testers">mobile-agent-testers <span aria-hidden="true">↗</span></a></h2>
+<p>20 AI testers on 20 different phones, in parallel, on GitHub&#x27;s free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-16">16 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,761<small>GitHub stars</small></strong></li><li class="row"><span class="rank">08</span><div class="project">
+<small>opensetlabs</small><h2><a href="https://github.com/opensetlabs/openset-llm">openset-llm <span aria-hidden="true">↗</span></a></h2>
+<p>Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-13">13 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,404<small>GitHub stars</small></strong></li><li class="row"><span class="rank">09</span><div class="project">
+<small>Sandflow-ai</small><h2><a href="https://github.com/Sandflow-ai/sand3d">sand3d <span aria-hidden="true">↗</span></a></h2>
+<p>3D modeling in Python, built for LLMs.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-03">03 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,394<small>GitHub stars</small></strong></li><li class="row"><span class="rank">10</span><div class="project">
+<small>JosssphZhou</small><h2><a href="https://github.com/JosssphZhou/poki">poki <span aria-hidden="true">↗</span></a></h2>
+<p>Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-05">05 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,241<small>GitHub stars</small></strong></li><li class="row"><span class="rank">11</span><div class="project">
+<small>agentes-chat</small><h2><a href="https://github.com/agentes-chat/agentes-chat">agentes-chat <span aria-hidden="true">↗</span></a></h2>
+<p>Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-09">09 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,107<small>GitHub stars</small></strong></li><li class="row"><span class="rank">12</span><div class="project">
+<small>voyager-so</small><h2><a href="https://github.com/voyager-so/vork">vork <span aria-hidden="true">↗</span></a></h2>
+<p>Headless 3D, VFX, and motion graphics engine for agents</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-05">05 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 1,779<small>GitHub stars</small></strong></li><li class="row"><span class="rank">13</span><div class="project">
+<small>kubai087</small><h2><a href="https://github.com/kubai087/kubai-icons">kubai-icons <span aria-hidden="true">↗</span></a></h2>
+<p>An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse them.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-03">03 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 1,457<small>GitHub stars</small></strong></li><li class="row"><span class="rank">14</span><div class="project">
+<small>Minglink</small><h2><a href="https://github.com/Minglink/dsh-jailbreak-workflow">dsh-jailbreak-workflow <span aria-hidden="true">↗</span></a></h2>
+<p>可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness (dsh-workflow-lite 0.11.0): canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming &amp; safety research.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-01">01 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 1,302<small>GitHub stars</small></strong></li><li class="row"><span class="rank">15</span><div class="project">
+<small>alexeyw</small><h2><a href="https://github.com/alexeyw/lot-map">lot-map <span aria-hidden="true">↗</span></a></h2>
+<p>Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-09">09 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 1,208<small>GitHub stars</small></strong></li><li class="row"><span class="rank">16</span><div class="project">
+<small>clipy-recorder</small><h2><a href="https://github.com/clipy-recorder/clipy">clipy <span aria-hidden="true">↗</span></a></h2>
+<p>The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-22">22 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 676<small>GitHub stars</small></strong></li><li class="row"><span class="rank">17</span><div class="project">
+<small>jackson-cmd</small><h2><a href="https://github.com/jackson-cmd/claude-multi-desktop">claude-multi-desktop <span aria-hidden="true">↗</span></a></h2>
+<p>Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-16">16 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 565<small>GitHub stars</small></strong></li><li class="row"><span class="rank">18</span><div class="project">
+<small>hovocope135-tech</small><h2><a href="https://github.com/hovocope135-tech/DSH-projects">DSH-projects <span aria-hidden="true">↗</span></a></h2>
+<p>探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-17">17 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 558<small>GitHub stars</small></strong></li><li class="row"><span class="rank">19</span><div class="project">
+<small>logitcai</small><h2><a href="https://github.com/logitcai/tinybrain">tinybrain <span aria-hidden="true">↗</span></a></h2>
+<p>A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-13">13 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 554<small>GitHub stars</small></strong></li><li class="row"><span class="rank">20</span><div class="project">
+<small>op7418</small><h2><a href="https://github.com/op7418/guizang-game-skill">guizang-game-skill <span aria-hidden="true">↗</span></a></h2>
+<p>歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-11">11 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 531<small>GitHub stars</small></strong></li></ol></section>
+<section id="archive"><h2>Edition archive</h2><ul><li><a href="../../editions/2026-11-29/">2026-11-29</a></li><li><a href="../../editions/2026-11-28/">2026-11-28</a></li><li><a href="../../editions/2026-11-27/">2026-11-27</a></li></ul></section>
+<footer><a href="https://github.com/Devparihar5/repopulse-ai#ranking">How the ranking works ↗</a></footer>
+</main></body></html>
