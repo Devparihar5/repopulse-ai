@@ -1,0 +1,188 @@
+{
+  "fresh_picks": true,
+  "date": "2026-11-30",
+  "observed": "2026-11-30T12:12:58.445626+00:00",
+  "start": "2026-11-01",
+  "repos": [
+    {
+      "id": 1468649172,
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "created": "2026-11-23",
+      "stars": 2638,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1474588528,
+      "name": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "created": "2026-11-27",
+      "stars": 1313,
+      "category": "machine-learning"
+    },
+    {
+      "id": 1451662178,
+      "name": "Dodaios/ste80-humanizer",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
+      "created": "2026-11-09",
+      "stars": 1185,
+      "category": "llm"
+    },
+    {
+      "id": 1445286453,
+      "name": "hyperionaidev/smolmaxxing",
+      "url": "https://github.com/hyperionaidev/smolmaxxing",
+      "description": "maxxing the ability to run different LLMs on the smallest devices possible",
+      "created": "2026-11-04",
+      "stars": 1172,
+      "category": "llm"
+    },
+    {
+      "id": 1448924811,
+      "name": "dabingfy-dot/solo-to-team-skills",
+      "url": "https://github.com/dabingfy-dot/solo-to-team-skills",
+      "description": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。",
+      "created": "2026-11-07",
+      "stars": 1154,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1465322684,
+      "name": "sous-labs/songe",
+      "url": "https://github.com/sous-labs/songe",
+      "description": "A training engine for your local model, using your idle compute",
+      "created": "2026-11-20",
+      "stars": 1153,
+      "category": "llm"
+    },
+    {
+      "id": 1457605310,
+      "name": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "created": "2026-11-14",
+      "stars": 1035,
+      "category": "llm"
+    },
+    {
+      "id": 1460180740,
+      "name": "boringmarketer/boring-marketing-skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "created": "2026-11-16",
+      "stars": 923,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1467769720,
+      "name": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "created": "2026-11-22",
+      "stars": 903,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1445663842,
+      "name": "TIGER-AI-Lab/WebsiteBench",
+      "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+      "description": "Can AI agents rebuild websites through browser exploration?",
+      "created": "2026-11-04",
+      "stars": 858,
+      "category": "llm"
+    },
+    {
+      "id": 1448553198,
+      "name": "ai-timon/timon",
+      "url": "https://github.com/ai-timon/timon",
+      "description": "Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place",
+      "created": "2026-11-06",
+      "stars": 830,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1460814476,
+      "name": "JimLiu/open-artifact",
+      "url": "https://github.com/JimLiu/open-artifact",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "created": "2026-11-17",
+      "stars": 827,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1441851226,
+      "name": "SAOS-3624/dsh-see-now",
+      "url": "https://github.com/SAOS-3624/dsh-see-now",
+      "description": "让 AI 实时看见你的屏幕：按变化量筛选帧、多帧拼进一张图，静止画面几乎不花 token",
+      "created": "2026-11-01",
+      "stars": 803,
+      "category": "llm"
+    },
+    {
+      "id": 1466272233,
+      "name": "w01fb0ss/PiBot",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+      "created": "2026-11-21",
+      "stars": 761,
+      "category": "llm"
+    },
+    {
+      "id": 1466927775,
+      "name": "Developing-Gamer/agent-sim",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
+      "created": "2026-11-21",
+      "stars": 646,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1477320751,
+      "name": "mays69426/oobabooga-webui",
+      "url": "https://github.com/mays69426/oobabooga-webui",
+      "description": "Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).",
+      "created": "2026-11-30",
+      "stars": 621,
+      "category": "llm"
+    },
+    {
+      "id": 1453885067,
+      "name": "molly554/whiteboard-ai-tutor",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "description": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
+      "created": "2026-11-11",
+      "stars": 582,
+      "category": "llm"
+    },
+    {
+      "id": 1455933518,
+      "name": "berkantay/gpucanvas",
+      "url": "https://github.com/berkantay/gpucanvas",
+      "description": "Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them.",
+      "created": "2026-11-12",
+      "stars": 568,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1453647570,
+      "name": "fendouai/ViralForge",
+      "url": "https://github.com/fendouai/ViralForge",
+      "description": "Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator",
+      "created": "2026-11-11",
+      "stars": 563,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1456652206,
+      "name": "ysunyang4/Nexus",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "description": "A local runtime for AI agents — persistent, rollback-safe execution for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints stay on your own machine.",
+      "created": "2026-11-13",
+      "stars": 520,
+      "category": "llm"
+    }
+  ]
+}
