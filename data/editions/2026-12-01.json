@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-01",
+  "observed": "2026-12-01T12:14:20.082568+00:00",
+  "start": "2026-11-02",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1452733335,
+      "name": "fengyiqicoder/awesome-fable-5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 271 live works (every link checked) + 160 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "created": "2026-11-10",
+      "stars": 1702,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1454737824,
+      "name": "jackson-cmd/risk-aware-trading-agents",
+      "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+      "description": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单",
+      "created": "2026-11-12",
+      "stars": 513,
+      "category": "llm"
+    },
+    {
+      "id": 1448640918,
+      "name": "shanselman/sandbox-mcp",
+      "url": "https://github.com/shanselman/sandbox-mcp",
+      "description": "Fresh, throwaway Windows machines for testing your apps: an MCP server and CLI that automate Windows Sandbox",
+      "created": "2026-11-06",
+      "stars": 501,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1468977659,
+      "name": "EL4CTEO/shrink-anything",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "created": "2026-11-23",
+      "stars": 479,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1450202768,
+      "name": "hridaya423/phonedriver",
+      "url": "https://github.com/hridaya423/phonedriver",
+      "description": "MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.",
+      "created": "2026-11-08",
+      "stars": 452,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1463127932,
+      "name": "lukendeasy/open-diagram",
+      "url": "https://github.com/lukendeasy/open-diagram",
+      "description": "Python building blocks for dense architecture diagrams that check their own layout",
+      "created": "2026-11-18",
+      "stars": 447,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1457736163,
+      "name": "Lumidarin/agy-capsule",
+      "url": "https://github.com/Lumidarin/agy-capsule",
+      "description": "Context usage, model quotas, token breakdowns, and generation metrics — right in your Antigravity composer.",
+      "created": "2026-11-14",
+      "stars": 431,
+      "category": "llm"
+    },
+    {
+      "id": 1453293167,
+      "name": "Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "description": "A curated list of papers for AI in Astronomy & Astrophysics.",
+      "created": "2026-11-10",
+      "stars": 427,
+      "category": "machine-learning"
+    },
+    {
+      "id": 1446179806,
+      "name": "TubeLabHQ/youtube-research-skills",
+      "url": "https://github.com/TubeLabHQ/youtube-research-skills",
+      "description": "AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.",
+      "created": "2026-11-04",
+      "stars": 422,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1452417816,
+      "name": "huawei-csl/MACaQ",
+      "url": "https://github.com/huawei-csl/MACaQ",
+      "description": "SOTA model-agnostic quantization for GGUF, local inference and beyond. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.",
+      "created": "2026-11-10",
+      "stars": 402,
+      "category": "llm"
+    },
+    {
+      "id": 1469563197,
+      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "created": "2026-11-24",
+      "stars": 389,
+      "category": "llm"
+    },
+    {
+      "id": 1448033453,
+      "name": "nishant-Tiwari24/cracked",
+      "url": "https://github.com/nishant-Tiwari24/cracked",
+      "description": "Skills for getting hired. Company-wise mock interviews, OAs with hidden tests and brutal resume roasts for 470+ companies, straight from your terminal.",
+      "created": "2026-11-06",
+      "stars": 368,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1473781940,
+      "name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "created": "2026-11-26",
+      "stars": 360,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1471003006,
+      "name": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+      "created": "2026-11-24",
+      "stars": 354,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1446347272,
+      "name": "cloveric/tarobird",
+      "url": "https://github.com/cloveric/tarobird",
+      "description": "Open-source, self-hosted ADE (agentic development environment) that works like a chat app (IM). Supports Codex, Claude Code, DeepSeek and other terminal agents; your phone picks up any task from your computer at any time. Free on macOS, Windows, iOS, Android.",
+      "created": "2026-11-05",
+      "stars": 352,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1457786110,
+      "name": "vaibhav-space/my-ai-coding-workflow",
+      "url": "https://github.com/vaibhav-space/my-ai-coding-workflow",
+      "description": "Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning → Critical Review → Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic.",
+      "created": "2026-11-14",
+      "stars": 352,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1447463948,
+      "name": "yucezerey/turkish-anti-ai-skill",
+      "url": "https://github.com/yucezerey/turkish-anti-ai-skill",
+      "description": "Türkçe metinlerdeki yapay zeka izlerini (AI slop, translationese, çeviri kokan cümle mimarisi ve TDK hatalarını) temizleyen Agent Skill ve Humanizer paketi.",
+      "created": "2026-11-05",
+      "stars": 339,
+      "category": "llm"
+    },
+    {
+      "id": 1450895435,
+      "name": "bookleme/bookleme",
+      "url": "https://github.com/bookleme/bookleme",
+      "description": "读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验",
+      "created": "2026-11-09",
+      "stars": 329,
+      "category": "llm"
+    },
+    {
+      "id": 1466566347,
+      "name": "ankurmans/vertov-screen-recorder",
+      "url": "https://github.com/ankurmans/vertov-screen-recorder",
+      "description": "Open-source screen recorder and video messaging for Show-First Work.",
+      "created": "2026-11-21",
+      "stars": 329,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1477326046,
+      "name": "lrahimi24/applio-fp8",
+      "url": "https://github.com/lrahimi24/applio-fp8",
+      "description": "Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio",
+      "created": "2026-11-30",
+      "stars": 329,
+      "category": "llm"
+    }
+  ]
+}
