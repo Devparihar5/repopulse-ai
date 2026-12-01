@@ -1,4 +1,4 @@
-"""Collect daily repository observations and freeze comparable editions."""
+"""Collect daily repository observations with a rolling no-repeat window."""
 import json
 import os
 import time
@@ -10,6 +10,8 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
 TOPICS = ["llm", "ai-agents", "rag", "machine-learning", "generative-ai", "computer-vision"]
+PAGES_PER_TOPIC = 3
+NO_REPEAT_DAYS = 7
 
 
 def api(path, body=None):
@@ -35,28 +37,50 @@ def api(path, body=None):
             time.sleep(delay)
 
 
-def discover(day, previous=()):
-    seen_ids = {repo.get("id") for repo in previous}
-    seen_names = {repo["name"].casefold() for repo in previous}
+def _identity_sets(editions):
+    ids, names = set(), set()
+    for edition in editions:
+        for repo in edition:
+            if repo.get("id") is not None:
+                ids.add(repo["id"])
+            name = repo.get("name") or repo.get("full_name")
+            if name:
+                names.add(name.casefold())
+    return ids, names
+
+
+def discover(day, previous=(), recent_editions=()):
+    """Return up to 20 candidates, excluding the previous picks and recent editions."""
+    excluded_ids, excluded_names = _identity_sets([previous, *recent_editions])
     start = day - timedelta(days=29)
     repos = {}
+
     for topic in TOPICS:
         query = f"topic:{topic} is:public fork:false archived:false stars:>0 created:{start}..{day}"
-        params = {"q": query, "sort": "stars", "order": "desc", "per_page": 100}
-        result = api("search/repositories?" + urlencode(params))
-        if result["incomplete_results"]:
-            raise RuntimeError(f"Incomplete GitHub search for {topic}")
-        for item in result["items"]:
-            if item["id"] in seen_ids or item["full_name"].casefold() in seen_names:
-                continue
-            created = item["created_at"][:10]
-            if start.isoformat() <= created <= day.isoformat():
-                repos.setdefault(item["id"], dict(
-                    id=item["id"], name=item["full_name"], url=item["html_url"], description=item["description"] or "",
-                    created=created, stars=item["stargazers_count"], category=topic,
-                ))
-    keys = sorted(repos, key=lambda key: (-repos[key]["stars"], key))
-    return [repos[key] for key in keys[:20]]
+        for page in range(1, PAGES_PER_TOPIC + 1):
+            params = {"q": query, "sort": "stars", "order": "desc", "per_page": 100, "page": page}
+            result = api("search/repositories?" + urlencode(params))
+            if result["incomplete_results"]:
+                raise RuntimeError(f"Incomplete GitHub search for {topic} (page {page})")
+            items = result.get("items", [])
+            if not items:
+                break
+            for item in items:
+                full_name = item["full_name"]
+                if item["id"] in excluded_ids or full_name.casefold() in excluded_names:
+                    continue
+                created = item["created_at"][:10]
+                if start.isoformat() <= created <= day.isoformat():
+                    repos.setdefault(item["id"], dict(
+                        id=item["id"], name=full_name, url=item["html_url"],
+                        description=item["description"] or "", created=created,
+                        stars=item["stargazers_count"], category=topic,
+                    ))
+            if len(items) < 100:
+                break
+
+    ranked = sorted(repos.values(), key=lambda repo: (-repo["stars"], repo["id"]))
+    return ranked[:20]
 
 
 def main():
@@ -65,13 +89,18 @@ def main():
     path = ROOT / "editions" / f"{day}.json"
     if path.exists():
         return
-    earlier = sorted(p for p in path.parent.glob("*.json") if p.stem < str(day))
-    previous = json.loads(earlier[-1].read_text())["repos"] if earlier else []
-    repos = discover(day, previous)
+
+    edition_files = sorted(
+        p for p in path.parent.glob("*.json")
+        if str(day - timedelta(days=NO_REPEAT_DAYS)) <= p.stem < str(day)
+    )
+    recent_editions = [json.loads(p.read_text())["repos"] for p in edition_files]
+    repos = discover(day, recent_editions=recent_editions)
     if not repos:
-        raise RuntimeError("No recent repositories found")
+        raise RuntimeError("No eligible repositories found after applying the 7-day no-repeat window")
+
     edition = dict(fresh_picks=True, date=str(day), observed=now.isoformat(),
-                   start=str(day - timedelta(days=29)), repos=repos)
+                   start=str(day - timedelta(days=29)), no_repeat_days=NO_REPEAT_DAYS, repos=repos)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(edition, ensure_ascii=False, indent=2) + "\n")
     tmp.replace(path)
