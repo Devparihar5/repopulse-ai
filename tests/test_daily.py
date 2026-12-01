@@ -30,3 +30,15 @@ class RecentRankingTests(unittest.TestCase):
         with patch.object(collect, "api", return_value={"items": items, "incomplete_results": False}):
             repos = collect.discover(date(2026, 11, 28), previous)
         self.assertEqual([repo["id"] for repo in repos], list(range(22, 2, -1)))
+
+    def test_repositories_from_any_of_last_seven_editions_are_excluded(self):
+        items = [dict(id=i, full_name=f"ai/model-{i}", html_url=f"https://github.com/ai/model-{i}",
+                      description="", created_at="2026-11-27", stargazers_count=i)
+                 for i in range(1, 26)]
+        recent = [[{"id": 25, "name": "ai/model-25"}],
+                  [{"id": 23, "name": "ai/model-23"}]]
+        with patch.object(collect, "api", return_value={"items": items, "incomplete_results": False}):
+            repos = collect.discover(date(2026, 11, 28), recent_editions=recent)
+        self.assertNotIn(25, [repo["id"] for repo in repos])
+        self.assertNotIn(23, [repo["id"] for repo in repos])
+        self.assertEqual(len(repos), 20)
