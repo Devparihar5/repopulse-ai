@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-02",
+  "observed": "2026-12-02T09:03:36.955477+00:00",
+  "start": "2026-11-03",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1464393445,
+      "name": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "created": "2026-11-19",
+      "stars": 570,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1476749632,
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "created": "2026-11-29",
+      "stars": 513,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1475142672,
+      "name": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "created": "2026-11-28",
+      "stars": 354,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1464213796,
+      "name": "Haruhi764/OmniCAD-Skill",
+      "url": "https://github.com/Haruhi764/OmniCAD-Skill",
+      "description": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
+      "created": "2026-11-19",
+      "stars": 318,
+      "category": "llm"
+    },
+    {
+      "id": 1477319007,
+      "name": "closure5573/facefusion-fp8",
+      "url": "https://github.com/closure5573/facefusion-fp8",
+      "description": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
+      "created": "2026-11-30",
+      "stars": 318,
+      "category": "llm"
+    },
+    {
+      "id": 1448971213,
+      "name": "jackulau/coding.sh",
+      "url": "https://github.com/jackulau/coding.sh",
+      "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+      "created": "2026-11-07",
+      "stars": 317,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1453804899,
+      "name": "electronicarts/perf-gs",
+      "url": "https://github.com/electronicarts/perf-gs",
+      "description": "Fast. Lean. Cross-vendor. Slang-based 3D Gaussian Splatting (3DGS) training in 10 seconds: extensible & efficient differentiable rendering.",
+      "created": "2026-11-11",
+      "stars": 317,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1451077477,
+      "name": "nickvasilescu/orgo-teammates",
+      "url": "https://github.com/nickvasilescu/orgo-teammates",
+      "description": "Open-source, self-hosted AI teammates, each with its own Orgo cloud computer, connected apps and memory. Works with xAI's Grok API. Independent project, not affiliated with xAI.",
+      "created": "2026-11-09",
+      "stars": 314,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1453712334,
+      "name": "aryamandarda/tamserve",
+      "url": "https://github.com/aryamandarda/tamserve",
+      "description": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
+      "created": "2026-11-11",
+      "stars": 295,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1472238758,
+      "name": "quietbig/image-line-sytrus",
+      "url": "https://github.com/quietbig/image-line-sytrus",
+      "description": "Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Windows 10/11, with six-operator FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for sound design and electronic music production.",
+      "created": "2026-11-25",
+      "stars": 287,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1452548035,
+      "name": "Veloresearch/kinetic",
+      "url": "https://github.com/Veloresearch/kinetic",
+      "description": "The open engine for running AI on your own computer. Fast, exact, open source.",
+      "created": "2026-11-10",
+      "stars": 283,
+      "category": "llm"
+    },
+    {
+      "id": 1477336690,
+      "name": "seleniumartifact/t2i-fp8",
+      "url": "https://github.com/seleniumartifact/t2i-fp8",
+      "description": "T2I, T2I Windows x64 Portable, T2I Local AI WebUI FP8 CUDA Download, T2i Fp8",
+      "created": "2026-11-30",
+      "stars": 281,
+      "category": "llm"
+    },
+    {
+      "id": 1477526990,
+      "name": "samlheath/ldsr-portable-x64",
+      "url": "https://github.com/samlheath/ldsr-portable-x64",
+      "description": "Ldsr Portable, Ldsr Portable Windows, Ldsr Portable, LDSR",
+      "created": "2026-11-30",
+      "stars": 278,
+      "category": "llm"
+    },
+    {
+      "id": 1459312054,
+      "name": "ombralabs/ombra",
+      "url": "https://github.com/ombralabs/ombra",
+      "description": "Official Ombra SDKs — stealth browser automation for Python, Node.js, .NET, Java, Go, PHP, Ruby and Rust.",
+      "created": "2026-11-15",
+      "stars": 272,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1444413035,
+      "name": "smokeeaasd/flawless-ui-ux",
+      "url": "https://github.com/smokeeaasd/flawless-ui-ux",
+      "description": "A UI/UX skill for coding agents to build distinctive, usable interfaces.",
+      "created": "2026-11-03",
+      "stars": 269,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1477327068,
+      "name": "lacquerflaky83/swarmui-cuda",
+      "url": "https://github.com/lacquerflaky83/swarmui-cuda",
+      "description": "Swarmui Cuda, Swarmui Cuda Windows, Swarmui Cuda, SwarmUI",
+      "created": "2026-11-30",
+      "stars": 264,
+      "category": "llm"
+    },
+    {
+      "id": 1460661203,
+      "name": "yzsind/mydb",
+      "url": "https://github.com/yzsind/mydb",
+      "description": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
+      "created": "2026-11-16",
+      "stars": 260,
+      "category": "rag"
+    },
+    {
+      "id": 1447858261,
+      "name": "talgent-work/workbench",
+      "url": "https://github.com/talgent-work/workbench",
+      "description": "Open-source managed agents you host yourself: your own AI Agent for real work, every Work in its own sandbox on your infrastructure.",
+      "created": "2026-11-06",
+      "stars": 259,
+      "category": "llm"
+    },
+    {
+      "id": 1459020341,
+      "name": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 256,
+      "category": "llm"
+    },
+    {
+      "id": 1465342782,
+      "name": "LIUFelix2004/dsh-workbuddy",
+      "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
+      "description": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
+      "created": "2026-11-20",
+      "stars": 256,
+      "category": "llm"
+    }
+  ]
+}
