@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-03",
+  "observed": "2026-12-03T12:25:16.457007+00:00",
+  "start": "2026-11-04",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1481116531,
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "created": "2026-12-02",
+      "stars": 2852,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1461163610,
+      "name": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+      "created": "2026-11-17",
+      "stars": 733,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1474728969,
+      "name": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+      "created": "2026-11-27",
+      "stars": 443,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1451341946,
+      "name": "FutureMLS-Lab/FlashStates",
+      "url": "https://github.com/FutureMLS-Lab/FlashStates",
+      "description": "Unlocking Flexible Hybrid State Management for Agentic LLM Inference",
+      "created": "2026-11-09",
+      "stars": 392,
+      "category": "llm"
+    },
+    {
+      "id": 1480095863,
+      "name": "matheusmongarde/zapflow",
+      "url": "https://github.com/matheusmongarde/zapflow",
+      "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "created": "2026-12-02",
+      "stars": 297,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1471039351,
+      "name": "IgorAherne/Spellcast3d",
+      "url": "https://github.com/IgorAherne/Spellcast3d",
+      "description": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
+      "created": "2026-11-25",
+      "stars": 292,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1472138919,
+      "name": "eust-w/open-robotics-plugin",
+      "url": "https://github.com/eust-w/open-robotics-plugin",
+      "description": "Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity, Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).",
+      "created": "2026-11-25",
+      "stars": 274,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1457199238,
+      "name": "usetuff/tuff",
+      "url": "https://github.com/usetuff/tuff",
+      "description": "Open-source, self-hosted alternative to Linear, ClickUp, Asana and Basecamp. Tasks, docs and chat in one place, where your team and its AI agents work side by side.",
+      "created": "2026-11-13",
+      "stars": 268,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1459019243,
+      "name": "weightcashiercupola/Gemini-Config-Checker-",
+      "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 255,
+      "category": "llm"
+    },
+    {
+      "id": 1461256214,
+      "name": "dayuwang401/VidRouteBench",
+      "url": "https://github.com/dayuwang401/VidRouteBench",
+      "description": "VidRouteBench: a benchmark for budgeted text-to-video routing across 16 model×config arms (121× cost span), plus OPMU cold-start routing. No GPU needed. arXiv:2611.28099",
+      "created": "2026-11-17",
+      "stars": 254,
+      "category": "machine-learning"
+    },
+    {
+      "id": 1459018145,
+      "name": "TurtleReside/Gemini-Config-Checker-",
+      "url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459018149,
+      "name": "VisionWormStudio/Gemini-Config-Checker-",
+      "url": "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459018150,
+      "name": "Violetnyudress/Gemini-Config-Checker-",
+      "url": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459018153,
+      "name": "TypeTyrantScheme/Gemini-Config-Checker-",
+      "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459018157,
+      "name": "TrooperFilter/Gemini-Config-Checker-",
+      "url": "https://github.com/TrooperFilter/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459018163,
+      "name": "Visionbeyondtrack/Gemini-Config-Checker-",
+      "url": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459018207,
+      "name": "VortexHostFeel/Gemini-Config-Checker-",
+      "url": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019228,
+      "name": "Watchlespeed/Gemini-Config-Checker-",
+      "url": "https://github.com/Watchlespeed/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019231,
+      "name": "WerewolfEmuHub/Gemini-Config-Checker-",
+      "url": "https://github.com/WerewolfEmuHub/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019240,
+      "name": "weldbladesmithwharf/Gemini-Config-Checker-",
+      "url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    }
+  ]
+}
