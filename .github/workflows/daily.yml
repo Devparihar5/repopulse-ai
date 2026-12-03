@@ -3,9 +3,9 @@ on:
   push:
     branches: [main]
   schedule:
-    # Daily at 8:00 AM India Standard Time (IST, UTC+05:30).
-    # GitHub Actions cron is evaluated in UTC: 02:30 UTC = 08:00 IST.
-    - cron: '30 2 * * *'
+    # Daily at 8:00 AM India Standard Time.
+    - cron: '0 8 * * *'
+      timezone: 'Asia/Kolkata'
   workflow_dispatch:
 concurrency:
   group: daily-pages
