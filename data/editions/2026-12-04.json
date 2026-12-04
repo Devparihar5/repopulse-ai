@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-04",
+  "observed": "2026-12-04T10:59:49.176308+00:00",
+  "start": "2026-11-05",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1479105237,
+      "name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "created": "2026-12-01",
+      "stars": 346,
+      "category": "llm"
+    },
+    {
+      "id": 1479797392,
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "created": "2026-12-01",
+      "stars": 340,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1467276066,
+      "name": "wzc520pyfm/open-intelligent-ui",
+      "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "created": "2026-11-22",
+      "stars": 276,
+      "category": "llm"
+    },
+    {
+      "id": 1474398429,
+      "name": "CodeGeek04/agent-desktop-fleet",
+      "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "created": "2026-11-27",
+      "stars": 258,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1459019266,
+      "name": "WestLocksmithSpout/Gemini-Config-Checker-",
+      "url": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019270,
+      "name": "WharfBoulderColander/Gemini-Config-Checker-",
+      "url": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019357,
+      "name": "WindGatorRise37/Gemini-Config-Checker-",
+      "url": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019359,
+      "name": "WinnerSpecialist/Gemini-Config-Checker-",
+      "url": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019360,
+      "name": "WingDataVacuum/Gemini-Config-Checker-",
+      "url": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459019371,
+      "name": "WindowStaffGate11/Gemini-Config-Checker-",
+      "url": "https://github.com/WindowStaffGate11/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459020291,
+      "name": "WireProvostPucker/Gemini-Config-Checker-",
+      "url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459020334,
+      "name": "WyrmClimberManacle/Gemini-Config-Checker-",
+      "url": "https://github.com/WyrmClimberManacle/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1459020338,
+      "name": "wisemeadowlarkspike/Gemini-Config-Checker-",
+      "url": "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1468954515,
+      "name": "CybeDefend/cybedefend",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+      "created": "2026-11-23",
+      "stars": 251,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1461695121,
+      "name": "ccarter01011/traxagent-claude-plugin",
+      "url": "https://github.com/ccarter01011/traxagent-claude-plugin",
+      "description": "Ask Claude, ChatGPT, Claude Code, Cursor or VS Code who spent your AI budget and what to fix. TraxAgent's read-only MCP server and Claude Code plugin.",
+      "created": "2026-11-17",
+      "stars": 250,
+      "category": "llm"
+    },
+    {
+      "id": 1448712866,
+      "name": "StaysUp/agentbus",
+      "url": "https://github.com/StaysUp/agentbus",
+      "description": "Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.",
+      "created": "2026-11-06",
+      "stars": 249,
+      "category": "llm"
+    },
+    {
+      "id": 1461289442,
+      "name": "phil-haderer/pxc",
+      "url": "https://github.com/phil-haderer/pxc",
+      "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).",
+      "created": "2026-11-17",
+      "stars": 249,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1468507631,
+      "name": "enwove/flyx",
+      "url": "https://github.com/enwove/flyx",
+      "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+      "created": "2026-11-23",
+      "stars": 236,
+      "category": "llm"
+    },
+    {
+      "id": 1457330625,
+      "name": "therandomsecurityguy/signet",
+      "url": "https://github.com/therandomsecurityguy/signet",
+      "description": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+      "created": "2026-11-14",
+      "stars": 233,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1446439331,
+      "name": "mitaku/andon",
+      "url": "https://github.com/mitaku/andon",
+      "description": "A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.",
+      "created": "2026-11-05",
+      "stars": 229,
+      "category": "ai-agents"
+    }
+  ]
+}

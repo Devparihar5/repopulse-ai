@@ -1,0 +1,142 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(() => {
+  const key = "repopulse-ai-theme";
+  const root = document.documentElement;
+  try {
+    if (localStorage.getItem(key) === "light") root.dataset.theme = "light";
+  } catch {
+    // Storage can be unavailable in private browsing.
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("theme-switch");
+    const updateLabel = () => {
+      button.textContent = root.dataset.theme === "light" ? "Dark theme" : "Light theme";
+    };
+    updateLabel();
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+      updateLabel();
+      try {
+        localStorage.setItem(key, root.dataset.theme);
+      } catch {
+        // The selected theme still applies for this page.
+      }
+    });
+  });
+})();
+</script>
+<title>04 December 2026 | RepoPulse AI</title><style>:root{color-scheme:dark;--ink:#ecf2e8;--muted:#b0bfb3;--line:#34473e;--paper:#111c18;--accent:#ffb18e;--surface:#26392f;--tag:#c6ddc8;font:16px/1.5 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+:root[data-theme="light"]{color-scheme:light;--ink:#1b302c;--muted:#53665e;--line:#d9dfd4;--paper:#f8f8f1;--accent:#ad442e;--surface:#e3ebdf;--tag:#365548}
+*{box-sizing:border-box}body,figure,ol,ul,h1,h2,p{margin:0}ol,ul{padding:0;list-style:none}.wrap{width:min(1120px,91%);margin:auto}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid #bf614b;outline-offset:4px}
+header{border-bottom:1px solid var(--line)}.mast,.brand,nav,.meta,.sectionhead,.sectionhead h2{display:flex;align-items:center}.mast,.sectionhead{justify-content:space-between}
+.mast{min-height:72px}.brand{gap:.4rem;font-size:1.23rem;font-weight:780;letter-spacing:-.055em;text-decoration:none}.brand b{font-size:.7em;color:var(--accent)}
+.brand em{display:grid;place-items:center;width:32px;height:32px;margin-right:.15rem;border-radius:9px;color:#f4bd8e;background:#25443b;font:700 30px/1 Georgia,serif}
+nav{gap:1.4rem}nav a{font-size:.88rem;text-decoration:none}nav a:hover,h2 a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:8%;align-items:center;padding:clamp(2.2rem,6vw,5rem) 0}
+.edition,figcaption,.rank,.sectionhead>span,.row small,.meta,.bars b{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.edition,figcaption{text-transform:uppercase;letter-spacing:.11em;font-size:.72rem;font-weight:650}.edition{color:var(--accent)}h1{font:500 clamp(3rem,6.5vw,5.7rem)/.96 "Instrument Serif",Georgia,serif;letter-spacing:-.058em;margin:.8rem 0 1rem}h1 em{color:var(--accent)}.intro p,.row p{color:var(--muted)}
+figure{background:#193832;color:#f6f5e9;padding:clamp(1.3rem,3vw,2.3rem);border-radius:1.3rem}figcaption{color:#f2cca5;margin-bottom:1.1rem}
+.bars{display:grid;gap:.75rem}.bars li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 5ch;align-items:center;gap:.75rem;font-size:.8rem}.bars li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bars b{text-align:right}.bars i{height:7px;background:#355149;border-radius:8px}.bars i:before{content:"";display:block;width:var(--width);height:100%;background:#ebb88e;border-radius:inherit}
+.sectionhead{gap:.7rem;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:1rem}.sectionhead h2,#archive h2{font:500 2rem/1.15 Georgia,serif;letter-spacing:-.045em}.sectionhead h2 small{font:600 .78rem/1.8 system-ui;background:var(--surface);margin-left:.6rem;padding:0 .55rem;border-radius:20px}.sectionhead>span,.meta{font-size:.75rem;color:var(--muted)}
+.row{display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:1.2rem;align-items:start;padding:1.45rem 0;border-bottom:1px solid var(--line)}.rank{color:var(--muted);font-size:1rem;padding-top:.2rem}.row:first-child .rank{color:var(--accent)}.project{overflow-wrap:anywhere}.project>small{color:var(--muted)}.row h2{font-size:1.4rem;letter-spacing:-.035em;line-height:1.3}.row h2 a{text-decoration:none}.row h2 a:hover{text-decoration:underline}.row h2 span{font-size:.75em;color:var(--accent)}.row p{margin:.4rem 0 .65rem;max-width:75ch}.meta{gap:.7rem;flex-wrap:wrap}.meta b{background:var(--surface);color:var(--tag);border-radius:5px;padding:.12rem .45rem;font-weight:500}.row strong{text-align:right;font-size:1.25rem;font-variant-numeric:tabular-nums}.row strong span{color:var(--accent)}.row strong small{display:block;font-size:.68rem;font-weight:400;color:var(--muted)}
+#archive{padding:2.5rem 0}#archive ul{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}#archive a{display:block;background:var(--surface);padding:.45rem .85rem;border-radius:6px}footer{padding:1rem 0 2rem;border-top:1px solid var(--line);font-size:.85rem}
+@media(max-width:720px){.intro{grid-template-columns:1fr;gap:1.6rem}.mast{min-height:60px}.row{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}.row strong{font-size:1rem}.sectionhead{align-items:start}.bars li{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 5ch}.meta{gap:.4rem}}
+
+#theme-switch{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2rem;padding:.45rem .8rem;font:600 .82rem/1.4 system-ui;cursor:pointer}
+#theme-switch:hover{border-color:var(--accent)}
+#theme-switch:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:470px){.mast{flex-wrap:wrap;gap:.5rem;padding:.65rem 0}nav{gap:.65rem}}
+</style></head>
+<body><header><div class="wrap mast"><a class="brand" href="../../"><em aria-hidden="true">∿</em> RepoPulse <b>AI</b></a>
+<nav aria-label="Main"><a href="../../">Latest</a><a href="#archive">Archive</a><button id="theme-switch" type="button" hidden>Light theme</button></nav></div></header>
+<main class="wrap"><section class="intro"><div><small class="edition">Daily edition · 04 December 2026</small>
+<h1>Top new <em>AI</em><br>repositories.</h1>
+<p>Fresh picks from the last 30 days, ranked by stars. Projects from the previous edition sit this one out.</p></div><figure><figcaption>Top five by stars</figcaption><ol class="bars"><li><span>how-to-train-your-gpt-zh</span><i style="--width:100.00%"></i><b>346</b></li><li><span>keystone</span><i style="--width:98.27%"></i><b>340</b></li><li><span>open-intelligent-ui</span><i style="--width:79.77%"></i><b>276</b></li><li><span>agent-desktop-fleet</span><i style="--width:74.57%"></i><b>258</b></li><li><span>Gemini-Config-Checker-</span><i style="--width:73.12%"></i><b>253</b></li></ol></figure></section>
+<section aria-label="Repository leaderboard"><div class="sectionhead"><h2>Leaderboard <small>20</small></h2><span>Updated 04 Dec 2026, 10:59 UTC</span></div><ol class="leaderboard"><li class="row"><span class="rank">01</span><div class="project">
+<small>l0K1ngg</small><h2><a href="https://github.com/l0K1ngg/how-to-train-your-gpt-zh">how-to-train-your-gpt-zh <span aria-hidden="true">↗</span></a></h2>
+<p>How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-12-01">01 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 346<small>GitHub stars</small></strong></li><li class="row"><span class="rank">02</span><div class="project">
+<small>seeARMS</small><h2><a href="https://github.com/seeARMS/keystone">keystone <span aria-hidden="true">↗</span></a></h2>
+<p>A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.</p><div class="meta"><b>computer-vision</b>
+<span>Created <time datetime="2026-12-01">01 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 340<small>GitHub stars</small></strong></li><li class="row"><span class="rank">03</span><div class="project">
+<small>wzc520pyfm</small><h2><a href="https://github.com/wzc520pyfm/open-intelligent-ui">open-intelligent-ui <span aria-hidden="true">↗</span></a></h2>
+<p>Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-22">22 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 276<small>GitHub stars</small></strong></li><li class="row"><span class="rank">04</span><div class="project">
+<small>CodeGeek04</small><h2><a href="https://github.com/CodeGeek04/agent-desktop-fleet">agent-desktop-fleet <span aria-hidden="true">↗</span></a></h2>
+<p>Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-27">27 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 258<small>GitHub stars</small></strong></li><li class="row"><span class="rank">05</span><div class="project">
+<small>WestLocksmithSpout</small><h2><a href="https://github.com/WestLocksmithSpout/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">06</span><div class="project">
+<small>WharfBoulderColander</small><h2><a href="https://github.com/WharfBoulderColander/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">07</span><div class="project">
+<small>WindGatorRise37</small><h2><a href="https://github.com/WindGatorRise37/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">08</span><div class="project">
+<small>WinnerSpecialist</small><h2><a href="https://github.com/WinnerSpecialist/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">09</span><div class="project">
+<small>WingDataVacuum</small><h2><a href="https://github.com/WingDataVacuum/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">10</span><div class="project">
+<small>WindowStaffGate11</small><h2><a href="https://github.com/WindowStaffGate11/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">11</span><div class="project">
+<small>WireProvostPucker</small><h2><a href="https://github.com/WireProvostPucker/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">12</span><div class="project">
+<small>WyrmClimberManacle</small><h2><a href="https://github.com/WyrmClimberManacle/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">13</span><div class="project">
+<small>wisemeadowlarkspike</small><h2><a href="https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-">Gemini-Config-Checker- <span aria-hidden="true">↗</span></a></h2>
+<p>Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) </p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-15">15 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 253<small>GitHub stars</small></strong></li><li class="row"><span class="rank">14</span><div class="project">
+<small>CybeDefend</small><h2><a href="https://github.com/CybeDefend/cybedefend">cybedefend <span aria-hidden="true">↗</span></a></h2>
+<p>Agentic ASPM, the open source Snyk alternative. A full security audit in one command</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-23">23 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 251<small>GitHub stars</small></strong></li><li class="row"><span class="rank">15</span><div class="project">
+<small>ccarter01011</small><h2><a href="https://github.com/ccarter01011/traxagent-claude-plugin">traxagent-claude-plugin <span aria-hidden="true">↗</span></a></h2>
+<p>Ask Claude, ChatGPT, Claude Code, Cursor or VS Code who spent your AI budget and what to fix. TraxAgent&#x27;s read-only MCP server and Claude Code plugin.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-17">17 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 250<small>GitHub stars</small></strong></li><li class="row"><span class="rank">16</span><div class="project">
+<small>StaysUp</small><h2><a href="https://github.com/StaysUp/agentbus">agentbus <span aria-hidden="true">↗</span></a></h2>
+<p>Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-06">06 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 249<small>GitHub stars</small></strong></li><li class="row"><span class="rank">17</span><div class="project">
+<small>phil-haderer</small><h2><a href="https://github.com/phil-haderer/pxc">pxc <span aria-hidden="true">↗</span></a></h2>
+<p>Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).</p><div class="meta"><b>generative-ai</b>
+<span>Created <time datetime="2026-11-17">17 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 249<small>GitHub stars</small></strong></li><li class="row"><span class="rank">18</span><div class="project">
+<small>enwove</small><h2><a href="https://github.com/enwove/flyx">flyx <span aria-hidden="true">↗</span></a></h2>
+<p>FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-23">23 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 236<small>GitHub stars</small></strong></li><li class="row"><span class="rank">19</span><div class="project">
+<small>therandomsecurityguy</small><h2><a href="https://github.com/therandomsecurityguy/signet">signet <span aria-hidden="true">↗</span></a></h2>
+<p>The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-14">14 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 233<small>GitHub stars</small></strong></li><li class="row"><span class="rank">20</span><div class="project">
+<small>mitaku</small><h2><a href="https://github.com/mitaku/andon">andon <span aria-hidden="true">↗</span></a></h2>
+<p>A one-person software factory: AI coding agents take issues from a kanban through review to merge, and call the owner only for decisions only they can make.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-05">05 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 229<small>GitHub stars</small></strong></li></ol></section>
+<section id="archive"><h2>Edition archive</h2><ul><li><a href="../../editions/2026-12-04/">2026-12-04</a></li><li><a href="../../editions/2026-12-03/">2026-12-03</a></li><li><a href="../../editions/2026-12-02/">2026-12-02</a></li><li><a href="../../editions/2026-12-01/">2026-12-01</a></li><li><a href="../../editions/2026-11-30/">2026-11-30</a></li><li><a href="../../editions/2026-11-29/">2026-11-29</a></li><li><a href="../../editions/2026-11-28/">2026-11-28</a></li><li><a href="../../editions/2026-11-27/">2026-11-27</a></li></ul></section>
+<footer><a href="https://github.com/Devparihar5/repopulse-ai#ranking">How the ranking works ↗</a></footer>
+</main></body></html>
