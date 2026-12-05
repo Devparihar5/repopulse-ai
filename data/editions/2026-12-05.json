@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-05",
+  "observed": "2026-12-05T11:05:45.537279+00:00",
+  "start": "2026-11-06",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1483645702,
+      "name": "rinbayconra1977/mit-institute-free-ai-api",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "created": "2026-12-04",
+      "stars": 569,
+      "category": "llm"
+    },
+    {
+      "id": 1483664307,
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "created": "2026-12-04",
+      "stars": 564,
+      "category": "llm"
+    },
+    {
+      "id": 1451867290,
+      "name": "weavon/weavon",
+      "url": "https://github.com/weavon/weavon",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "created": "2026-11-09",
+      "stars": 455,
+      "category": "llm"
+    },
+    {
+      "id": 1454095622,
+      "name": "Chisiki1/muse-agent-operations-kit",
+      "url": "https://github.com/Chisiki1/muse-agent-operations-kit",
+      "description": "Adoption kit for personal AI agent operations (Muse), plus two generalized skill documents — defect discovery, and the defect fixing and verification loop. Designs and procedures only, in Japanese and English.",
+      "created": "2026-11-11",
+      "stars": 271,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1451242298,
+      "name": "yungSNAT/reformed-agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+      "created": "2026-11-09",
+      "stars": 265,
+      "category": "llm"
+    },
+    {
+      "id": 1448027961,
+      "name": "thetahealth/ironm",
+      "url": "https://github.com/thetahealth/ironm",
+      "description": "The AI fitness coach that sees all your data: training, food and sleep. Camera form check, workout plans built for you, and every change asks you first. Open source, powered by Mirobody. 看得到你全部数据的 AI 健身教练：练、吃、睡一起看，一起安排。",
+      "created": "2026-11-06",
+      "stars": 247,
+      "category": "llm"
+    },
+    {
+      "id": 1471739272,
+      "name": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "created": "2026-11-25",
+      "stars": 244,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1457536223,
+      "name": "TobyWang1996/animon",
+      "url": "https://github.com/TobyWang1996/animon",
+      "description": "A character-based AI companion prototype with local memory and optional voice interaction.",
+      "created": "2026-11-14",
+      "stars": 239,
+      "category": "llm"
+    },
+    {
+      "id": 1458598768,
+      "name": "agenticslabs-xyz/lurensic",
+      "url": "https://github.com/agenticslabs-xyz/lurensic",
+      "description": "Deception-based defence against AI-driven attacks",
+      "created": "2026-11-15",
+      "stars": 233,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1456635592,
+      "name": "StormBrawlerSack/legwork-osint-ai-investigator",
+      "url": "https://github.com/StormBrawlerSack/legwork-osint-ai-investigator",
+      "description": "AI OSINT investigator for Windows: ask a question in plain words and get an answer built from public sources, with a source on every sentence.",
+      "created": "2026-11-13",
+      "stars": 224,
+      "category": "llm"
+    },
+    {
+      "id": 1449503656,
+      "name": "kilolonion/agent-vscreen",
+      "url": "https://github.com/kilolonion/agent-vscreen",
+      "description": "A background virtual screen on your Android phone for any AI agent, on the phone, a computer or the cloud: it operates apps on a separate display while you keep using the phone. CLI / MCP / HTTP, via Shizuku or root. 安卓手机上的后台副屏：手机、电脑或云端的 AI agent 都能用它操作应用。",
+      "created": "2026-11-07",
+      "stars": 221,
+      "category": "llm"
+    },
+    {
+      "id": 1452435546,
+      "name": "native-bond-lab/Jev-Interaction",
+      "url": "https://github.com/native-bond-lab/Jev-Interaction",
+      "description": "System-One-controlled full-duplex voice interaction: turn-taking as plain-language decisions judged by Jev.",
+      "created": "2026-11-10",
+      "stars": 221,
+      "category": "llm"
+    },
+    {
+      "id": 1458091044,
+      "name": "topapothecarycanal/ai--manus2.0",
+      "url": "https://github.com/topapothecarycanal/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 220,
+      "category": "llm"
+    },
+    {
+      "id": 1458091062,
+      "name": "toppatronweave/ai--manus2.0",
+      "url": "https://github.com/toppatronweave/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 219,
+      "category": "llm"
+    },
+    {
+      "id": 1447847580,
+      "name": "knot07/AegisOps",
+      "url": "https://github.com/knot07/AegisOps",
+      "description": "御枢 · AegisOps — AI 安全运营工作台：告警研判、应急响应、漏洞整改，连接 Atlas、模型、工具与工作流。",
+      "created": "2026-11-06",
+      "stars": 217,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1458091047,
+      "name": "topconstableinlet67/ai--manus2.0",
+      "url": "https://github.com/topconstableinlet67/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 216,
+      "category": "llm"
+    },
+    {
+      "id": 1452124646,
+      "name": "mit-han-lab/EvolvingInfra",
+      "url": "https://github.com/mit-han-lab/EvolvingInfra",
+      "description": "An inference framework that adapt to diverse and dynamic agent workloads",
+      "created": "2026-11-10",
+      "stars": 215,
+      "category": "llm"
+    },
+    {
+      "id": 1458099148,
+      "name": "violetkomodolimit/ai--manus2.0",
+      "url": "https://github.com/violetkomodolimit/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 214,
+      "category": "llm"
+    },
+    {
+      "id": 1458099036,
+      "name": "Tonephorepair/ai--manus2.0",
+      "url": "https://github.com/Tonephorepair/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 212,
+      "category": "llm"
+    },
+    {
+      "id": 1458099058,
+      "name": "trackersnailgrip/ai--manus2.0",
+      "url": "https://github.com/trackersnailgrip/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 212,
+      "category": "llm"
+    }
+  ]
+}
