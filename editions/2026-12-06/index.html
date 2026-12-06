@@ -1,0 +1,142 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(() => {
+  const key = "repopulse-ai-theme";
+  const root = document.documentElement;
+  try {
+    if (localStorage.getItem(key) === "light") root.dataset.theme = "light";
+  } catch {
+    // Storage can be unavailable in private browsing.
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("theme-switch");
+    const updateLabel = () => {
+      button.textContent = root.dataset.theme === "light" ? "Dark theme" : "Light theme";
+    };
+    updateLabel();
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+      updateLabel();
+      try {
+        localStorage.setItem(key, root.dataset.theme);
+      } catch {
+        // The selected theme still applies for this page.
+      }
+    });
+  });
+})();
+</script>
+<title>06 December 2026 | RepoPulse AI</title><style>:root{color-scheme:dark;--ink:#ecf2e8;--muted:#b0bfb3;--line:#34473e;--paper:#111c18;--accent:#ffb18e;--surface:#26392f;--tag:#c6ddc8;font:16px/1.5 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+:root[data-theme="light"]{color-scheme:light;--ink:#1b302c;--muted:#53665e;--line:#d9dfd4;--paper:#f8f8f1;--accent:#ad442e;--surface:#e3ebdf;--tag:#365548}
+*{box-sizing:border-box}body,figure,ol,ul,h1,h2,p{margin:0}ol,ul{padding:0;list-style:none}.wrap{width:min(1120px,91%);margin:auto}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid #bf614b;outline-offset:4px}
+header{border-bottom:1px solid var(--line)}.mast,.brand,nav,.meta,.sectionhead,.sectionhead h2{display:flex;align-items:center}.mast,.sectionhead{justify-content:space-between}
+.mast{min-height:72px}.brand{gap:.4rem;font-size:1.23rem;font-weight:780;letter-spacing:-.055em;text-decoration:none}.brand b{font-size:.7em;color:var(--accent)}
+.brand em{display:grid;place-items:center;width:32px;height:32px;margin-right:.15rem;border-radius:9px;color:#f4bd8e;background:#25443b;font:700 30px/1 Georgia,serif}
+nav{gap:1.4rem}nav a{font-size:.88rem;text-decoration:none}nav a:hover,h2 a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:8%;align-items:center;padding:clamp(2.2rem,6vw,5rem) 0}
+.edition,figcaption,.rank,.sectionhead>span,.row small,.meta,.bars b{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.edition,figcaption{text-transform:uppercase;letter-spacing:.11em;font-size:.72rem;font-weight:650}.edition{color:var(--accent)}h1{font:500 clamp(3rem,6.5vw,5.7rem)/.96 "Instrument Serif",Georgia,serif;letter-spacing:-.058em;margin:.8rem 0 1rem}h1 em{color:var(--accent)}.intro p,.row p{color:var(--muted)}
+figure{background:#193832;color:#f6f5e9;padding:clamp(1.3rem,3vw,2.3rem);border-radius:1.3rem}figcaption{color:#f2cca5;margin-bottom:1.1rem}
+.bars{display:grid;gap:.75rem}.bars li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 5ch;align-items:center;gap:.75rem;font-size:.8rem}.bars li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bars b{text-align:right}.bars i{height:7px;background:#355149;border-radius:8px}.bars i:before{content:"";display:block;width:var(--width);height:100%;background:#ebb88e;border-radius:inherit}
+.sectionhead{gap:.7rem;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:1rem}.sectionhead h2,#archive h2{font:500 2rem/1.15 Georgia,serif;letter-spacing:-.045em}.sectionhead h2 small{font:600 .78rem/1.8 system-ui;background:var(--surface);margin-left:.6rem;padding:0 .55rem;border-radius:20px}.sectionhead>span,.meta{font-size:.75rem;color:var(--muted)}
+.row{display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:1.2rem;align-items:start;padding:1.45rem 0;border-bottom:1px solid var(--line)}.rank{color:var(--muted);font-size:1rem;padding-top:.2rem}.row:first-child .rank{color:var(--accent)}.project{overflow-wrap:anywhere}.project>small{color:var(--muted)}.row h2{font-size:1.4rem;letter-spacing:-.035em;line-height:1.3}.row h2 a{text-decoration:none}.row h2 a:hover{text-decoration:underline}.row h2 span{font-size:.75em;color:var(--accent)}.row p{margin:.4rem 0 .65rem;max-width:75ch}.meta{gap:.7rem;flex-wrap:wrap}.meta b{background:var(--surface);color:var(--tag);border-radius:5px;padding:.12rem .45rem;font-weight:500}.row strong{text-align:right;font-size:1.25rem;font-variant-numeric:tabular-nums}.row strong span{color:var(--accent)}.row strong small{display:block;font-size:.68rem;font-weight:400;color:var(--muted)}
+#archive{padding:2.5rem 0}#archive ul{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}#archive a{display:block;background:var(--surface);padding:.45rem .85rem;border-radius:6px}footer{padding:1rem 0 2rem;border-top:1px solid var(--line);font-size:.85rem}
+@media(max-width:720px){.intro{grid-template-columns:1fr;gap:1.6rem}.mast{min-height:60px}.row{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}.row strong{font-size:1rem}.sectionhead{align-items:start}.bars li{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 5ch}.meta{gap:.4rem}}
+
+#theme-switch{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2rem;padding:.45rem .8rem;font:600 .82rem/1.4 system-ui;cursor:pointer}
+#theme-switch:hover{border-color:var(--accent)}
+#theme-switch:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:470px){.mast{flex-wrap:wrap;gap:.5rem;padding:.65rem 0}nav{gap:.65rem}}
+</style></head>
+<body><header><div class="wrap mast"><a class="brand" href="../../"><em aria-hidden="true">∿</em> RepoPulse <b>AI</b></a>
+<nav aria-label="Main"><a href="../../">Latest</a><a href="#archive">Archive</a><button id="theme-switch" type="button" hidden>Light theme</button></nav></div></header>
+<main class="wrap"><section class="intro"><div><small class="edition">Daily edition · 06 December 2026</small>
+<h1>Top new <em>AI</em><br>repositories.</h1>
+<p>Fresh picks from the last 30 days, ranked by stars. Projects from the previous edition sit this one out.</p></div><figure><figcaption>Top five by stars</figcaption><ol class="bars"><li><span>lingbot-map-v2</span><i style="--width:100.00%"></i><b>691</b></li><li><span>oathburn</span><i style="--width:40.38%"></i><b>279</b></li><li><span>pob4agents</span><i style="--width:34.88%"></i><b>241</b></li><li><span>jastxmarket</span><i style="--width:31.55%"></i><b>218</b></li><li><span>agent-traffic-analytics</span><i style="--width:30.82%"></i><b>213</b></li></ol></figure></section>
+<section aria-label="Repository leaderboard"><div class="sectionhead"><h2>Leaderboard <small>20</small></h2><span>Updated 06 Dec 2026, 10:46 UTC</span></div><ol class="leaderboard"><li class="row"><span class="rank">01</span><div class="project">
+<small>Robbyant</small><h2><a href="https://github.com/Robbyant/lingbot-map-v2">lingbot-map-v2 <span aria-hidden="true">↗</span></a></h2>
+<p>LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction</p><div class="meta"><b>computer-vision</b>
+<span>Created <time datetime="2026-11-26">26 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 691<small>GitHub stars</small></strong></li><li class="row"><span class="rank">02</span><div class="project">
+<small>Oathbreaker-AI</small><h2><a href="https://github.com/Oathbreaker-AI/oathburn">oathburn <span aria-hidden="true">↗</span></a></h2>
+<p>Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-28">28 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 279<small>GitHub stars</small></strong></li><li class="row"><span class="rank">03</span><div class="project">
+<small>exilemoulei</small><h2><a href="https://github.com/exilemoulei/pob4agents">pob4agents <span aria-hidden="true">↗</span></a></h2>
+<p>Path of Building for AI agents — import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki, search trade &amp; crafting. 专为 AI 打造的流放之路 PoB 工具</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-12">12 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 241<small>GitHub stars</small></strong></li><li class="row"><span class="rank">04</span><div class="project">
+<small>nazribenla</small><h2><a href="https://github.com/nazribenla/jastxmarket">jastxmarket <span aria-hidden="true">↗</span></a></h2>
+<p>JASTX Market - AI-native quantitative trading system by NOKI Research Group. Project Home: https://jastx.com | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the AI Era of Global Quantitative Trading.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-12-05">05 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 218<small>GitHub stars</small></strong></li><li class="row"><span class="rank">05</span><div class="project">
+<small>tartini-ai</small><h2><a href="https://github.com/tartini-ai/agent-traffic-analytics">agent-traffic-analytics <span aria-hidden="true">↗</span></a></h2>
+<p>AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-13">13 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 213<small>GitHub stars</small></strong></li><li class="row"><span class="rank">06</span><div class="project">
+<small>ForceCarpenterHearth</small><h2><a href="https://github.com/ForceCarpenterHearth/freellmapi-hub">freellmapi-hub <span aria-hidden="true">↗</span></a></h2>
+<p>Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-12-04">04 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 213<small>GitHub stars</small></strong></li><li class="row"><span class="rank">07</span><div class="project">
+<small>TrapBladesmith</small><h2><a href="https://github.com/TrapBladesmith/ai--manus2.0">ai--manus2.0 <span aria-hidden="true">↗</span></a></h2>
+<p>AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-14">14 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 212<small>GitHub stars</small></strong></li><li class="row"><span class="rank">08</span><div class="project">
+<small>Ultimateakiln</small><h2><a href="https://github.com/Ultimateakiln/ai--manus2.0">ai--manus2.0 <span aria-hidden="true">↗</span></a></h2>
+<p>AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-14">14 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 212<small>GitHub stars</small></strong></li><li class="row"><span class="rank">09</span><div class="project">
+<small>PrivateInverter</small><h2><a href="https://github.com/PrivateInverter/ComfyUI">ComfyUI <span aria-hidden="true">↗</span></a></h2>
+<p>Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.</p><div class="meta"><b>generative-ai</b>
+<span>Created <time datetime="2026-12-02">02 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 212<small>GitHub stars</small></strong></li><li class="row"><span class="rank">10</span><div class="project">
+<small>taboospecialistblade</small><h2><a href="https://github.com/taboospecialistblade/ai--manus2.0">ai--manus2.0 <span aria-hidden="true">↗</span></a></h2>
+<p>AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-14">14 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 211<small>GitHub stars</small></strong></li><li class="row"><span class="rank">11</span><div class="project">
+<small>scarletdonorhovel</small><h2><a href="https://github.com/scarletdonorhovel/kiri-agent-extended">kiri-agent-extended <span aria-hidden="true">↗</span></a></h2>
+<p>Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-12-04">04 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 210<small>GitHub stars</small></strong></li><li class="row"><span class="rank">12</span><div class="project">
+<small>zellige-ai</small><h2><a href="https://github.com/zellige-ai/basinkv">basinkv <span aria-hidden="true">↗</span></a></h2>
+<p>Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-12-01">01 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 209<small>GitHub stars</small></strong></li><li class="row"><span class="rank">13</span><div class="project">
+<small>CityChampionBoutique</small><h2><a href="https://github.com/CityChampionBoutique/orca-community">orca-community <span aria-hidden="true">↗</span></a></h2>
+<p>Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-12-04">04 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 209<small>GitHub stars</small></strong></li><li class="row"><span class="rank">14</span><div class="project">
+<small>Beingmogutter</small><h2><a href="https://github.com/Beingmogutter/t3code-extended">t3code-extended <span aria-hidden="true">↗</span></a></h2>
+<p>Extended community fork of t3code — control Claude Code, Codex and other coding agents from any computer or phone, with extra profiles, themes and automation.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-12-04">04 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 208<small>GitHub stars</small></strong></li><li class="row"><span class="rank">15</span><div class="project">
+<small>ysunyang4</small><h2><a href="https://github.com/ysunyang4/webagent">webagent <span aria-hidden="true">↗</span></a></h2>
+<p>Browser extension that connects web AI assistants (ChatGPT, Google AI Studio, Gemini, DeepSeek, Kimi, Qwen) to the local Nexus execution layer for workspace, file, and script workflows.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-11">11 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 206<small>GitHub stars</small></strong></li><li class="row"><span class="rank">16</span><div class="project">
+<small>lynote-ai</small><h2><a href="https://github.com/lynote-ai/ai-tutor">ai-tutor <span aria-hidden="true">↗</span></a></h2>
+<p>Self-hosted AI tutor and learning assistant for self-study, e-learning, and exam prep. Turn study notes, PDFs, and lecture notes into a chapter learning path and a quiz. It only teaches a sentence it can quote. Bring your own model key.</p><div class="meta"><b>generative-ai</b>
+<span>Created <time datetime="2026-11-16">16 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 206<small>GitHub stars</small></strong></li><li class="row"><span class="rank">17</span><div class="project">
+<small>yijiejiang</small><h2><a href="https://github.com/yijiejiang/kaogong-school">kaogong-school <span aria-hidden="true">↗</span></a></h2>
+<p>本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-16">16 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 206<small>GitHub stars</small></strong></li><li class="row"><span class="rank">18</span><div class="project">
+<small>w1ccc</small><h2><a href="https://github.com/w1ccc/sap-data-mcp">sap-data-mcp <span aria-hidden="true">↗</span></a></h2>
+<p>Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud OData and public-cloud released APIs. Every call audited; credentials stay local.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-20">20 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 204<small>GitHub stars</small></strong></li><li class="row"><span class="rank">19</span><div class="project">
+<small>langchain-samples</small><h2><a href="https://github.com/langchain-samples/Persistent-Agent">Persistent-Agent <span aria-hidden="true">↗</span></a></h2>
+<p>Persistent Agent is a proactive, always-on, goal-oriented agent. Think Muse or Instinct, but for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can run in the background to take work off your plate. Built on Managed Deep Agents (MDA).</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-24">24 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 201<small>GitHub stars</small></strong></li><li class="row"><span class="rank">20</span><div class="project">
+<small>davimatosms</small><h2><a href="https://github.com/davimatosms/Arara-voice">Arara-voice <span aria-hidden="true">↗</span></a></h2>
+<p>Ditado por voz grátis, open source e 100% local para português do Brasil (Windows e macOS). Whisper no seu computador: aperte o atalho, fale e o texto é colado no cursor. Free offline voice typing / speech-to-text.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-13">13 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 198<small>GitHub stars</small></strong></li></ol></section>
+<section id="archive"><h2>Edition archive</h2><ul><li><a href="../../editions/2026-12-06/">2026-12-06</a></li><li><a href="../../editions/2026-12-05/">2026-12-05</a></li><li><a href="../../editions/2026-12-04/">2026-12-04</a></li><li><a href="../../editions/2026-12-03/">2026-12-03</a></li><li><a href="../../editions/2026-12-02/">2026-12-02</a></li><li><a href="../../editions/2026-12-01/">2026-12-01</a></li><li><a href="../../editions/2026-11-30/">2026-11-30</a></li><li><a href="../../editions/2026-11-29/">2026-11-29</a></li><li><a href="../../editions/2026-11-28/">2026-11-28</a></li><li><a href="../../editions/2026-11-27/">2026-11-27</a></li></ul></section>
+<footer><a href="https://github.com/Devparihar5/repopulse-ai#ranking">How the ranking works ↗</a></footer>
+</main></body></html>
