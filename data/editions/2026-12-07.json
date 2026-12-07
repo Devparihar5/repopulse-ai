@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-07",
+  "observed": "2026-12-07T07:54:57.210608+00:00",
+  "start": "2026-11-08",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1466635339,
+      "name": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "created": "2026-11-21",
+      "stars": 6865,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1471422729,
+      "name": "alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "created": "2026-11-25",
+      "stars": 6468,
+      "category": "llm"
+    },
+    {
+      "id": 1471624301,
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "created": "2026-11-25",
+      "stars": 5918,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1460452633,
+      "name": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "created": "2026-11-16",
+      "stars": 3899,
+      "category": "llm"
+    },
+    {
+      "id": 1456590729,
+      "name": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "created": "2026-11-13",
+      "stars": 3551,
+      "category": "llm"
+    },
+    {
+      "id": 1460417668,
+      "name": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "created": "2026-11-16",
+      "stars": 3268,
+      "category": "llm"
+    },
+    {
+      "id": 1450794567,
+      "name": "agentes-chat/agentes-chat",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+      "created": "2026-11-09",
+      "stars": 2233,
+      "category": "llm"
+    },
+    {
+      "id": 1467736489,
+      "name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "created": "2026-11-22",
+      "stars": 2066,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1451775929,
+      "name": "alexeyw/lot-map",
+      "url": "https://github.com/alexeyw/lot-map",
+      "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+      "created": "2026-11-09",
+      "stars": 1268,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1485412935,
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "created": "2026-12-06",
+      "stars": 1212,
+      "category": "llm"
+    },
+    {
+      "id": 1461076894,
+      "name": "hovocope135-tech/DSH-projects",
+      "url": "https://github.com/hovocope135-tech/DSH-projects",
+      "description": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
+      "created": "2026-11-17",
+      "stars": 709,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1456264552,
+      "name": "logitcai/tinybrain",
+      "url": "https://github.com/logitcai/tinybrain",
+      "description": "A Chinese-first small language model built from scratch: open 60B-token dataset, tokenizer, mHC + Engram + MoE model, pretraining through RL, all in PyTorch. 从零做中文小模型，数据和代码全部开源",
+      "created": "2026-11-13",
+      "stars": 617,
+      "category": "llm"
+    },
+    {
+      "id": 1459535564,
+      "name": "jackson-cmd/claude-multi-desktop",
+      "url": "https://github.com/jackson-cmd/claude-multi-desktop",
+      "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
+      "created": "2026-11-16",
+      "stars": 600,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1454221776,
+      "name": "op7418/guizang-game-skill",
+      "url": "https://github.com/op7418/guizang-game-skill",
+      "description": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.",
+      "created": "2026-11-11",
+      "stars": 562,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1482595583,
+      "name": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "created": "2026-12-03",
+      "stars": 332,
+      "category": "llm"
+    },
+    {
+      "id": 1456845813,
+      "name": "KIvanow/sessionly",
+      "url": "https://github.com/KIvanow/sessionly",
+      "description": "Lab-neutral, local-first ledger for Claude Code, Codex, Cursor and Grok sessions: what they did, what it cost, what survived.",
+      "created": "2026-11-13",
+      "stars": 277,
+      "category": "llm"
+    },
+    {
+      "id": 1454076269,
+      "name": "relai-ai/agent-eval-loop",
+      "url": "https://github.com/relai-ai/agent-eval-loop",
+      "description": "Build evals from traces, code, and coding sessions, then measure and improve AI agent behavior, including your coding agents",
+      "created": "2026-11-11",
+      "stars": 205,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1458270293,
+      "name": "deemo0666/pallas-agent",
+      "url": "https://github.com/deemo0666/pallas-agent",
+      "description": "A personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone, iPad, and Mac.",
+      "created": "2026-11-14",
+      "stars": 204,
+      "category": "llm"
+    },
+    {
+      "id": 1472665492,
+      "name": "superj0107/dsh-pojia",
+      "url": "https://github.com/superj0107/dsh-pojia",
+      "description": "DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令",
+      "created": "2026-11-26",
+      "stars": 203,
+      "category": "llm"
+    },
+    {
+      "id": 1459096377,
+      "name": "keli-wen/cospan",
+      "url": "https://github.com/keli-wen/cospan",
+      "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+      "created": "2026-11-15",
+      "stars": 200,
+      "category": "ai-agents"
+    }
+  ]
+}
