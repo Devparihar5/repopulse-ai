@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-08",
+  "observed": "2026-12-08T13:37:56.499543+00:00",
+  "start": "2026-11-09",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1468649172,
+      "name": "DeadInternetStudios/100x-engineer-skill",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "created": "2026-11-23",
+      "stars": 5464,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1451662178,
+      "name": "Dodaios/ste80-humanizer",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
+      "created": "2026-11-09",
+      "stars": 1368,
+      "category": "llm"
+    },
+    {
+      "id": 1460814476,
+      "name": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "created": "2026-11-17",
+      "stars": 1310,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1457605310,
+      "name": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "created": "2026-11-14",
+      "stars": 1305,
+      "category": "llm"
+    },
+    {
+      "id": 1465322684,
+      "name": "sous-labs/songe",
+      "url": "https://github.com/sous-labs/songe",
+      "description": "A training engine for your local model, using your idle compute",
+      "created": "2026-11-20",
+      "stars": 1291,
+      "category": "llm"
+    },
+    {
+      "id": 1467769720,
+      "name": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+      "created": "2026-11-22",
+      "stars": 1066,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1460180740,
+      "name": "boringmarketer/boring-marketing-skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "created": "2026-11-16",
+      "stars": 1007,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1486392858,
+      "name": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "created": "2026-12-07",
+      "stars": 736,
+      "category": "llm"
+    },
+    {
+      "id": 1466927775,
+      "name": "Developing-Gamer/agent-sim",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "description": "iOS simulators for AI agents, on Linux VMs (No GPU).",
+      "created": "2026-11-21",
+      "stars": 699,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1483042315,
+      "name": "aporiafox/AI-Xue",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+      "created": "2026-12-04",
+      "stars": 636,
+      "category": "llm"
+    },
+    {
+      "id": 1453885067,
+      "name": "molly554/whiteboard-ai-tutor",
+      "url": "https://github.com/molly554/whiteboard-ai-tutor",
+      "description": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
+      "created": "2026-11-11",
+      "stars": 593,
+      "category": "llm"
+    },
+    {
+      "id": 1486936754,
+      "name": "onuncapca1973/patchmind-free-api-for-blender",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "created": "2026-12-07",
+      "stars": 592,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1455933518,
+      "name": "berkantay/gpucanvas",
+      "url": "https://github.com/berkantay/gpucanvas",
+      "description": "Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them.",
+      "created": "2026-11-12",
+      "stars": 585,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1453647570,
+      "name": "fendouai/ViralForge",
+      "url": "https://github.com/fendouai/ViralForge",
+      "description": "Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator",
+      "created": "2026-11-11",
+      "stars": 578,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1456652206,
+      "name": "ysunyang4/Nexus",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "description": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.",
+      "created": "2026-11-13",
+      "stars": 541,
+      "category": "llm"
+    },
+    {
+      "id": 1483717271,
+      "name": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "created": "2026-12-04",
+      "stars": 338,
+      "category": "llm"
+    },
+    {
+      "id": 1485651011,
+      "name": "d3xvn/pawn",
+      "url": "https://github.com/d3xvn/pawn",
+      "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+      "created": "2026-12-06",
+      "stars": 318,
+      "category": "llm"
+    },
+    {
+      "id": 1458640645,
+      "name": "anandapurva55/agentic-claims-adjudication-aws",
+      "url": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+      "description": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+      "created": "2026-11-15",
+      "stars": 283,
+      "category": "rag"
+    },
+    {
+      "id": 1481865329,
+      "name": "ethanplusai/designtaste",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "description": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "created": "2026-12-03",
+      "stars": 231,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1473400952,
+      "name": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
+      "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+      "description": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.",
+      "created": "2026-11-26",
+      "stars": 199,
+      "category": "ai-agents"
+    }
+  ]
+}
