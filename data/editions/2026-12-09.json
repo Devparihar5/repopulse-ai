@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-09",
+  "observed": "2026-12-09T15:23:30.985974+00:00",
+  "start": "2026-11-10",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1452733335,
+      "name": "fengyiqicoder/awesome-fable-5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "description": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.",
+      "created": "2026-11-10",
+      "stars": 2365,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1473781940,
+      "name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "created": "2026-11-26",
+      "stars": 1002,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1469563197,
+      "name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+      "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+      "created": "2026-11-24",
+      "stars": 810,
+      "category": "llm"
+    },
+    {
+      "id": 1468977659,
+      "name": "EL4CTEO/shrink-anything",
+      "url": "https://github.com/EL4CTEO/shrink-anything",
+      "description": "Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.",
+      "created": "2026-11-23",
+      "stars": 620,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1466566347,
+      "name": "ankurmans/vertov-screen-recorder",
+      "url": "https://github.com/ankurmans/vertov-screen-recorder",
+      "description": "Open-source screen recorder and video messaging for Show-First Work.",
+      "created": "2026-11-21",
+      "stars": 585,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1454737824,
+      "name": "jackson-cmd/risk-aware-trading-agents",
+      "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+      "description": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单",
+      "created": "2026-11-12",
+      "stars": 548,
+      "category": "llm"
+    },
+    {
+      "id": 1457736163,
+      "name": "Lumidarin/agy-capsule",
+      "url": "https://github.com/Lumidarin/agy-capsule",
+      "description": "Context usage, model quotas, token breakdowns, and generation metrics — right in your Antigravity composer.",
+      "created": "2026-11-14",
+      "stars": 497,
+      "category": "llm"
+    },
+    {
+      "id": 1471003006,
+      "name": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "description": "Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).",
+      "created": "2026-11-24",
+      "stars": 482,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1463127932,
+      "name": "lukendeasy/open-diagram",
+      "url": "https://github.com/lukendeasy/open-diagram",
+      "description": "Python building blocks for dense architecture diagrams that check their own layout",
+      "created": "2026-11-18",
+      "stars": 478,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1452417816,
+      "name": "huawei-csl/MACaQ",
+      "url": "https://github.com/huawei-csl/MACaQ",
+      "description": "SOTA model-agnostic quantization for GGUF, local inference and beyond,  accepted at AAAI'27. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.",
+      "created": "2026-11-10",
+      "stars": 437,
+      "category": "llm"
+    },
+    {
+      "id": 1453293167,
+      "name": "Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "url": "https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy",
+      "description": "A curated list of papers for AI in Astronomy & Astrophysics.",
+      "created": "2026-11-10",
+      "stars": 434,
+      "category": "machine-learning"
+    },
+    {
+      "id": 1488346047,
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "created": "2026-12-08",
+      "stars": 431,
+      "category": "llm"
+    },
+    {
+      "id": 1457786110,
+      "name": "vaibhav-space/my-ai-coding-workflow",
+      "url": "https://github.com/vaibhav-space/my-ai-coding-workflow",
+      "description": "Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning → Critical Review → Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic.",
+      "created": "2026-11-14",
+      "stars": 360,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1463531928,
+      "name": "Johnson-Durui/ApexCluster",
+      "url": "https://github.com/Johnson-Durui/ApexCluster",
+      "description": "ApexCluster v2.0 — Local-First Multi-Lab Agent Command OS: 6 Frontier Labs, Fabel DAG, Git Worktrees, Split Diff Review, Streaming Terminal, Live Preview & Shared Memory | 本地优先多厂商 Agent 指挥操作系统",
+      "created": "2026-11-19",
+      "stars": 336,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1477919782,
+      "name": "hi-harness/hi-harness",
+      "url": "https://github.com/hi-harness/hi-harness",
+      "description": "Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.",
+      "created": "2026-11-30",
+      "stars": 239,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1482841898,
+      "name": "synvia-corp/Open-Higgsfield",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "description": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+      "created": "2026-12-04",
+      "stars": 225,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1487294805,
+      "name": "machina-exm/machinas-ugc-studio",
+      "url": "https://github.com/machina-exm/machinas-ugc-studio",
+      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+      "created": "2026-12-07",
+      "stars": 217,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1472670001,
+      "name": "spytensor/muster",
+      "url": "https://github.com/spytensor/muster",
+      "description": "Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control plane built in: web, desktop and iOS clients, agent registry, policy gateway, approvals, traces, audit log. Sign-in with Feishu, WeCom, DingTalk or SSO. Self-hosted, built on OpenClaw.",
+      "created": "2026-11-26",
+      "stars": 216,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1477941663,
+      "name": "banbanzhige/zeqi",
+      "url": "https://github.com/banbanzhige/zeqi",
+      "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
+      "created": "2026-11-30",
+      "stars": 216,
+      "category": "llm"
+    },
+    {
+      "id": 1485631751,
+      "name": "mingzi206-gh/GemBridge",
+      "url": "https://github.com/mingzi206-gh/GemBridge",
+      "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.",
+      "created": "2026-12-06",
+      "stars": 204,
+      "category": "ai-agents"
+    }
+  ]
+}

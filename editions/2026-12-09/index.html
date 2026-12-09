@@ -1,0 +1,142 @@
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(() => {
+  const key = "repopulse-ai-theme";
+  const root = document.documentElement;
+  try {
+    if (localStorage.getItem(key) === "light") root.dataset.theme = "light";
+  } catch {
+    // Storage can be unavailable in private browsing.
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("theme-switch");
+    const updateLabel = () => {
+      button.textContent = root.dataset.theme === "light" ? "Dark theme" : "Light theme";
+    };
+    updateLabel();
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light";
+      updateLabel();
+      try {
+        localStorage.setItem(key, root.dataset.theme);
+      } catch {
+        // The selected theme still applies for this page.
+      }
+    });
+  });
+})();
+</script>
+<title>09 December 2026 | RepoPulse AI</title><style>:root{color-scheme:dark;--ink:#ecf2e8;--muted:#b0bfb3;--line:#34473e;--paper:#111c18;--accent:#ffb18e;--surface:#26392f;--tag:#c6ddc8;font:16px/1.5 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+:root[data-theme="light"]{color-scheme:light;--ink:#1b302c;--muted:#53665e;--line:#d9dfd4;--paper:#f8f8f1;--accent:#ad442e;--surface:#e3ebdf;--tag:#365548}
+*{box-sizing:border-box}body,figure,ol,ul,h1,h2,p{margin:0}ol,ul{padding:0;list-style:none}.wrap{width:min(1120px,91%);margin:auto}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid #bf614b;outline-offset:4px}
+header{border-bottom:1px solid var(--line)}.mast,.brand,nav,.meta,.sectionhead,.sectionhead h2{display:flex;align-items:center}.mast,.sectionhead{justify-content:space-between}
+.mast{min-height:72px}.brand{gap:.4rem;font-size:1.23rem;font-weight:780;letter-spacing:-.055em;text-decoration:none}.brand b{font-size:.7em;color:var(--accent)}
+.brand em{display:grid;place-items:center;width:32px;height:32px;margin-right:.15rem;border-radius:9px;color:#f4bd8e;background:#25443b;font:700 30px/1 Georgia,serif}
+nav{gap:1.4rem}nav a{font-size:.88rem;text-decoration:none}nav a:hover,h2 a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:8%;align-items:center;padding:clamp(2.2rem,6vw,5rem) 0}
+.edition,figcaption,.rank,.sectionhead>span,.row small,.meta,.bars b{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.edition,figcaption{text-transform:uppercase;letter-spacing:.11em;font-size:.72rem;font-weight:650}.edition{color:var(--accent)}h1{font:500 clamp(3rem,6.5vw,5.7rem)/.96 "Instrument Serif",Georgia,serif;letter-spacing:-.058em;margin:.8rem 0 1rem}h1 em{color:var(--accent)}.intro p,.row p{color:var(--muted)}
+figure{background:#193832;color:#f6f5e9;padding:clamp(1.3rem,3vw,2.3rem);border-radius:1.3rem}figcaption{color:#f2cca5;margin-bottom:1.1rem}
+.bars{display:grid;gap:.75rem}.bars li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 5ch;align-items:center;gap:.75rem;font-size:.8rem}.bars li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bars b{text-align:right}.bars i{height:7px;background:#355149;border-radius:8px}.bars i:before{content:"";display:block;width:var(--width);height:100%;background:#ebb88e;border-radius:inherit}
+.sectionhead{gap:.7rem;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:1rem}.sectionhead h2,#archive h2{font:500 2rem/1.15 Georgia,serif;letter-spacing:-.045em}.sectionhead h2 small{font:600 .78rem/1.8 system-ui;background:var(--surface);margin-left:.6rem;padding:0 .55rem;border-radius:20px}.sectionhead>span,.meta{font-size:.75rem;color:var(--muted)}
+.row{display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:1.2rem;align-items:start;padding:1.45rem 0;border-bottom:1px solid var(--line)}.rank{color:var(--muted);font-size:1rem;padding-top:.2rem}.row:first-child .rank{color:var(--accent)}.project{overflow-wrap:anywhere}.project>small{color:var(--muted)}.row h2{font-size:1.4rem;letter-spacing:-.035em;line-height:1.3}.row h2 a{text-decoration:none}.row h2 a:hover{text-decoration:underline}.row h2 span{font-size:.75em;color:var(--accent)}.row p{margin:.4rem 0 .65rem;max-width:75ch}.meta{gap:.7rem;flex-wrap:wrap}.meta b{background:var(--surface);color:var(--tag);border-radius:5px;padding:.12rem .45rem;font-weight:500}.row strong{text-align:right;font-size:1.25rem;font-variant-numeric:tabular-nums}.row strong span{color:var(--accent)}.row strong small{display:block;font-size:.68rem;font-weight:400;color:var(--muted)}
+#archive{padding:2.5rem 0}#archive ul{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1rem}#archive a{display:block;background:var(--surface);padding:.45rem .85rem;border-radius:6px}footer{padding:1rem 0 2rem;border-top:1px solid var(--line);font-size:.85rem}
+@media(max-width:720px){.intro{grid-template-columns:1fr;gap:1.6rem}.mast{min-height:60px}.row{grid-template-columns:1.6rem minmax(0,1fr) auto;gap:.5rem}.row strong{font-size:1rem}.sectionhead{align-items:start}.bars li{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 5ch}.meta{gap:.4rem}}
+
+#theme-switch{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:2rem;padding:.45rem .8rem;font:600 .82rem/1.4 system-ui;cursor:pointer}
+#theme-switch:hover{border-color:var(--accent)}
+#theme-switch:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media(max-width:470px){.mast{flex-wrap:wrap;gap:.5rem;padding:.65rem 0}nav{gap:.65rem}}
+</style></head>
+<body><header><div class="wrap mast"><a class="brand" href="../../"><em aria-hidden="true">∿</em> RepoPulse <b>AI</b></a>
+<nav aria-label="Main"><a href="../../">Latest</a><a href="#archive">Archive</a><button id="theme-switch" type="button" hidden>Light theme</button></nav></div></header>
+<main class="wrap"><section class="intro"><div><small class="edition">Daily edition · 09 December 2026</small>
+<h1>Top new <em>AI</em><br>repositories.</h1>
+<p>Fresh picks from the last 30 days, ranked by stars. Projects from the previous edition sit this one out.</p></div><figure><figcaption>Top five by stars</figcaption><ol class="bars"><li><span>awesome-fable-5.2</span><i style="--width:100.00%"></i><b>2,365</b></li><li><span>clara</span><i style="--width:42.37%"></i><b>1,002</b></li><li><span>BioSignal-Guided-LLM-Reinforcement-Learning</span><i style="--width:34.25%"></i><b>810</b></li><li><span>shrink-anything</span><i style="--width:26.22%"></i><b>620</b></li><li><span>vertov-screen-recorder</span><i style="--width:24.74%"></i><b>585</b></li></ol></figure></section>
+<section aria-label="Repository leaderboard"><div class="sectionhead"><h2>Leaderboard <small>20</small></h2><span>Updated 09 Dec 2026, 15:23 UTC</span></div><ol class="leaderboard"><li class="row"><span class="rank">01</span><div class="project">
+<small>fengyiqicoder</small><h2><a href="https://github.com/fengyiqicoder/awesome-fable-5.2">awesome-fable-5.2 <span aria-hidden="true">↗</span></a></h2>
+<p>Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.</p><div class="meta"><b>generative-ai</b>
+<span>Created <time datetime="2026-11-10">10 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 2,365<small>GitHub stars</small></strong></li><li class="row"><span class="rank">02</span><div class="project">
+<small>sherwinvishesh</small><h2><a href="https://github.com/sherwinvishesh/clara">clara <span aria-hidden="true">↗</span></a></h2>
+<p>Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-26">26 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 1,002<small>GitHub stars</small></strong></li><li class="row"><span class="rank">03</span><div class="project">
+<small>brainintelli</small><h2><a href="https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning">BioSignal-Guided-LLM-Reinforcement-Learning <span aria-hidden="true">↗</span></a></h2>
+<p>Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-24">24 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 810<small>GitHub stars</small></strong></li><li class="row"><span class="rank">04</span><div class="project">
+<small>EL4CTEO</small><h2><a href="https://github.com/EL4CTEO/shrink-anything">shrink-anything <span aria-hidden="true">↗</span></a></h2>
+<p>Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase, and keep each cut only if your own tests still pass.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-23">23 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 620<small>GitHub stars</small></strong></li><li class="row"><span class="rank">05</span><div class="project">
+<small>ankurmans</small><h2><a href="https://github.com/ankurmans/vertov-screen-recorder">vertov-screen-recorder <span aria-hidden="true">↗</span></a></h2>
+<p>Open-source screen recorder and video messaging for Show-First Work.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-21">21 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 585<small>GitHub stars</small></strong></li><li class="row"><span class="rank">06</span><div class="project">
+<small>jackson-cmd</small><h2><a href="https://github.com/jackson-cmd/risk-aware-trading-agents">risk-aware-trading-agents <span aria-hidden="true">↗</span></a></h2>
+<p>AI trading agents for US stocks with news backtesting that can&#x27;t see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-12">12 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 548<small>GitHub stars</small></strong></li><li class="row"><span class="rank">07</span><div class="project">
+<small>Lumidarin</small><h2><a href="https://github.com/Lumidarin/agy-capsule">agy-capsule <span aria-hidden="true">↗</span></a></h2>
+<p>Context usage, model quotas, token breakdowns, and generation metrics — right in your Antigravity composer.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-14">14 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 497<small>GitHub stars</small></strong></li><li class="row"><span class="rank">08</span><div class="project">
+<small>matheusmongarde</small><h2><a href="https://github.com/matheusmongarde/garimpo">garimpo <span aria-hidden="true">↗</span></a></h2>
+<p>Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-24">24 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 482<small>GitHub stars</small></strong></li><li class="row"><span class="rank">09</span><div class="project">
+<small>lukendeasy</small><h2><a href="https://github.com/lukendeasy/open-diagram">open-diagram <span aria-hidden="true">↗</span></a></h2>
+<p>Python building blocks for dense architecture diagrams that check their own layout</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-18">18 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 478<small>GitHub stars</small></strong></li><li class="row"><span class="rank">10</span><div class="project">
+<small>huawei-csl</small><h2><a href="https://github.com/huawei-csl/MACaQ">MACaQ <span aria-hidden="true">↗</span></a></h2>
+<p>SOTA model-agnostic quantization for GGUF, local inference and beyond,  accepted at AAAI&#x27;27. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-10">10 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 437<small>GitHub stars</small></strong></li><li class="row"><span class="rank">11</span><div class="project">
+<small>Xin-YuXiao</small><h2><a href="https://github.com/Xin-YuXiao/Awesome-AI-for-Astronomy">Awesome-AI-for-Astronomy <span aria-hidden="true">↗</span></a></h2>
+<p>A curated list of papers for AI in Astronomy &amp; Astrophysics.</p><div class="meta"><b>machine-learning</b>
+<span>Created <time datetime="2026-11-10">10 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 434<small>GitHub stars</small></strong></li><li class="row"><span class="rank">12</span><div class="project">
+<small>erkamyaman</small><h2><a href="https://github.com/erkamyaman/sleepytoken">sleepytoken <span aria-hidden="true">↗</span></a></h2>
+<p>Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-12-08">08 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 431<small>GitHub stars</small></strong></li><li class="row"><span class="rank">13</span><div class="project">
+<small>vaibhav-space</small><h2><a href="https://github.com/vaibhav-space/my-ai-coding-workflow">my-ai-coding-workflow <span aria-hidden="true">↗</span></a></h2>
+<p>Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning → Critical Review → Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-14">14 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 360<small>GitHub stars</small></strong></li><li class="row"><span class="rank">14</span><div class="project">
+<small>Johnson-Durui</small><h2><a href="https://github.com/Johnson-Durui/ApexCluster">ApexCluster <span aria-hidden="true">↗</span></a></h2>
+<p>ApexCluster v2.0 — Local-First Multi-Lab Agent Command OS: 6 Frontier Labs, Fabel DAG, Git Worktrees, Split Diff Review, Streaming Terminal, Live Preview &amp; Shared Memory | 本地优先多厂商 Agent 指挥操作系统</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-19">19 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 336<small>GitHub stars</small></strong></li><li class="row"><span class="rank">15</span><div class="project">
+<small>hi-harness</small><h2><a href="https://github.com/hi-harness/hi-harness">hi-harness <span aria-hidden="true">↗</span></a></h2>
+<p>Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-30">30 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 239<small>GitHub stars</small></strong></li><li class="row"><span class="rank">16</span><div class="project">
+<small>synvia-corp</small><h2><a href="https://github.com/synvia-corp/Open-Higgsfield">Open-Higgsfield <span aria-hidden="true">↗</span></a></h2>
+<p>Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.</p><div class="meta"><b>generative-ai</b>
+<span>Created <time datetime="2026-12-04">04 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 225<small>GitHub stars</small></strong></li><li class="row"><span class="rank">17</span><div class="project">
+<small>machina-exm</small><h2><a href="https://github.com/machina-exm/machinas-ugc-studio">machinas-ugc-studio <span aria-hidden="true">↗</span></a></h2>
+<p>Machina&#x27;s UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-12-07">07 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 217<small>GitHub stars</small></strong></li><li class="row"><span class="rank">18</span><div class="project">
+<small>spytensor</small><h2><a href="https://github.com/spytensor/muster">muster <span aria-hidden="true">↗</span></a></h2>
+<p>Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. An enterprise agent workspace with the control plane built in: web, desktop and iOS clients, agent registry, policy gateway, approvals, traces, audit log. Sign-in with Feishu, WeCom, DingTalk or SSO. Self-hosted, built on OpenClaw.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-11-26">26 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 216<small>GitHub stars</small></strong></li><li class="row"><span class="rank">19</span><div class="project">
+<small>banbanzhige</small><h2><a href="https://github.com/banbanzhige/zeqi">zeqi <span aria-hidden="true">↗</span></a></h2>
+<p>择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。</p><div class="meta"><b>llm</b>
+<span>Created <time datetime="2026-11-30">30 Nov 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 216<small>GitHub stars</small></strong></li><li class="row"><span class="rank">20</span><div class="project">
+<small>mingzi206-gh</small><h2><a href="https://github.com/mingzi206-gh/GemBridge">GemBridge <span aria-hidden="true">↗</span></a></h2>
+<p>Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up.</p><div class="meta"><b>ai-agents</b>
+<span>Created <time datetime="2026-12-06">06 Dec 2026</time></span></div></div>
+<strong><span aria-hidden="true">☆</span> 204<small>GitHub stars</small></strong></li></ol></section>
+<section id="archive"><h2>Edition archive</h2><ul><li><a href="../../editions/2026-12-09/">2026-12-09</a></li><li><a href="../../editions/2026-12-08/">2026-12-08</a></li><li><a href="../../editions/2026-12-07/">2026-12-07</a></li><li><a href="../../editions/2026-12-06/">2026-12-06</a></li><li><a href="../../editions/2026-12-05/">2026-12-05</a></li><li><a href="../../editions/2026-12-04/">2026-12-04</a></li><li><a href="../../editions/2026-12-03/">2026-12-03</a></li><li><a href="../../editions/2026-12-02/">2026-12-02</a></li><li><a href="../../editions/2026-12-01/">2026-12-01</a></li><li><a href="../../editions/2026-11-30/">2026-11-30</a></li><li><a href="../../editions/2026-11-29/">2026-11-29</a></li><li><a href="../../editions/2026-11-28/">2026-11-28</a></li><li><a href="../../editions/2026-11-27/">2026-11-27</a></li></ul></section>
+<footer><a href="https://github.com/Devparihar5/repopulse-ai#ranking">How the ranking works ↗</a></footer>
+</main></body></html>
