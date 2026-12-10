@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-10",
+  "observed": "2026-12-10T17:12:34.641478+00:00",
+  "start": "2026-11-11",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1464393445,
+      "name": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "created": "2026-11-19",
+      "stars": 896,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1476749632,
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "created": "2026-11-29",
+      "stars": 724,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1475142672,
+      "name": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "created": "2026-11-28",
+      "stars": 508,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1464213796,
+      "name": "Haruhi764/OmniCAD-Skill",
+      "url": "https://github.com/Haruhi764/OmniCAD-Skill",
+      "description": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
+      "created": "2026-11-19",
+      "stars": 476,
+      "category": "llm"
+    },
+    {
+      "id": 1453804899,
+      "name": "electronicarts/perf-gs",
+      "url": "https://github.com/electronicarts/perf-gs",
+      "description": "Fast. Lean. Cross-vendor. Slang-based 3D Gaussian Splatting (3DGS) training in 10 seconds: extensible & efficient differentiable rendering.",
+      "created": "2026-11-11",
+      "stars": 376,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1453712334,
+      "name": "aryamandarda/tamserve",
+      "url": "https://github.com/aryamandarda/tamserve",
+      "description": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
+      "created": "2026-11-11",
+      "stars": 303,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1465342782,
+      "name": "LIUFelix2004/dsh-workbuddy",
+      "url": "https://github.com/LIUFelix2004/dsh-workbuddy",
+      "description": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
+      "created": "2026-11-20",
+      "stars": 282,
+      "category": "llm"
+    },
+    {
+      "id": 1459312054,
+      "name": "ombralabs/ombra",
+      "url": "https://github.com/ombralabs/ombra",
+      "description": "Official Ombra SDKs — stealth browser automation for Python, Node.js, .NET, Java, Go, PHP, Ruby and Rust.",
+      "created": "2026-11-15",
+      "stars": 280,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1460661203,
+      "name": "yzsind/wodenbase",
+      "url": "https://github.com/yzsind/wodenbase",
+      "description": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
+      "created": "2026-11-16",
+      "stars": 274,
+      "category": "rag"
+    },
+    {
+      "id": 1459020341,
+      "name": "YellowLaborerMarket/Gemini-Config-Checker-",
+      "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 255,
+      "category": "llm"
+    },
+    {
+      "id": 1485598667,
+      "name": "borealisalastor-byte/ai-vision-lab",
+      "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
+      "description": "Vestra: detect 191 everyday objects in any photo, entirely in your browser. YOLO-World + ONNX Runtime Web.",
+      "created": "2026-12-06",
+      "stars": 247,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1483612983,
+      "name": "michaelheina/threejs-cinematic-skill-for-agents",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+      "created": "2026-12-04",
+      "stars": 242,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1464966593,
+      "name": "GF007/game-rebuild-kit",
+      "url": "https://github.com/GF007/game-rebuild-kit",
+      "description": "AI-assisted game analysis and reconstruction, working toward one-click workflows for any game.",
+      "created": "2026-11-20",
+      "stars": 240,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1464364221,
+      "name": "datadrivenconstruction/OpenConstructionDesign",
+      "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+      "description": "Open-source CAD-BIM editor where you and your AI build the same model with the same 144 tools: desktop, browser, CLI, MCP, IFC in/out, ERP link.",
+      "created": "2026-11-19",
+      "stars": 212,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1455320423,
+      "name": "yasakani-dev/yasakani",
+      "url": "https://github.com/yasakani-dev/yasakani",
+      "description": "Fast local LLM engine for Qwen3.8-27B, Inkling-2 Mini & Gemma 4 31B: 4-bit RotG4 KV, 2-GPU TP=2, browser GUI, OpenAI API, Windows CUDA + Linux/V100/AMD ROCm HIP source builds",
+      "created": "2026-11-12",
+      "stars": 205,
+      "category": "llm"
+    },
+    {
+      "id": 1463173836,
+      "name": "LofiSu/OfferHunter",
+      "url": "https://github.com/LofiSu/OfferHunter",
+      "description": "Open-source STAR resume skill for AI jobs. Use with Claude, ChatGPT, Codex, Grok, and other agents. Bilingual examples, real JD references, and HTML/LaTeX templates. 中文 AI 求职简历。",
+      "created": "2026-11-18",
+      "stars": 204,
+      "category": "llm"
+    },
+    {
+      "id": 1454103024,
+      "name": "weiwenhao/dudu",
+      "url": "https://github.com/weiwenhao/dudu",
+      "description": "基于 DSH 的多智能体高效协作助手",
+      "created": "2026-11-11",
+      "stars": 201,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1453930909,
+      "name": "DeskLabs-OpenSource/DeskVoice",
+      "url": "https://github.com/DeskLabs-OpenSource/DeskVoice",
+      "description": "Central telefônica open source operada por agentes de IA. Atende, executa ferramentas durante a ligação, consulta um humano e segue trabalhando depois que a chamada termina. Self-hosted.",
+      "created": "2026-11-11",
+      "stars": 199,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1458117406,
+      "name": "Domush/antigravity-plugin-context-mode",
+      "url": "https://github.com/Domush/antigravity-plugin-context-mode",
+      "description": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.",
+      "created": "2026-11-14",
+      "stars": 194,
+      "category": "rag"
+    },
+    {
+      "id": 1477761073,
+      "name": "DicSeek/gemlatch",
+      "url": "https://github.com/DicSeek/gemlatch",
+      "description": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+      "created": "2026-11-30",
+      "stars": 194,
+      "category": "llm"
+    }
+  ]
+}
