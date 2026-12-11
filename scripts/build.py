@@ -34,7 +34,7 @@ def render(edition, dates, prefix):
             bars.append(f'<li><span>{escape(name)}</span><i style="--width:{width:.2f}%"></i><b>{repo["stars"]:,}</b></li>')
         created = datetime.fromisoformat(repo["created"]).strftime("%d %b %Y")
         cards.append(f"""<li class="row"><span class="rank">{i:02}</span><div class="project">
-<small>{escape(owner)}</small><h2><a href="{url}">{escape(name)} <span aria-hidden="true">↗</span></a></h2>
+<small>{escape(owner)}</small><h2><a href="{url}" target="_blank" rel="noopener noreferrer">{escape(name)} <span aria-hidden="true">↗</span></a></h2>
 <p>{escape(repo['description'])}</p><div class="meta"><b>{escape(repo['category'])}</b>
 <span>Created <time datetime="{repo['created']}">{created}</time></span></div></div>
 <strong><span aria-hidden="true">☆</span> {repo['stars']:,}<small>GitHub stars</small></strong></li>""")
