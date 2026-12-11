@@ -1,7 +1,9 @@
 """Collect daily repository observations with a rolling no-repeat window."""
 import json
 import os
+import re
 import time
+from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError
@@ -12,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1] / "data"
 TOPICS = ["llm", "ai-agents", "rag", "machine-learning", "generative-ai", "computer-vision"]
 PAGES_PER_TOPIC = 3
 NO_REPEAT_DAYS = 7
+DUPLICATE_DESCRIPTION_THRESHOLD = 0.88
 
 
 def api(path, body=None):
@@ -49,8 +52,46 @@ def _identity_sets(editions):
     return ids, names
 
 
+def _normalized_text(value):
+    return " ".join(re.findall(r"[a-z0-9]+", (value or "").casefold()))
+
+
+def _same_project(left, right):
+    """Detect copies with the same repository slug and substantially matching descriptions."""
+    left_slug = _normalized_text(left.get("name", "").split("/")[-1])
+    right_slug = _normalized_text(right.get("name", "").split("/")[-1])
+    if not left_slug or left_slug != right_slug:
+        return False
+    left_description = _normalized_text(left.get("description"))
+    right_description = _normalized_text(right.get("description"))
+    if not left_description or not right_description:
+        return left_description == right_description
+    return SequenceMatcher(None, left_description, right_description).ratio() >= DUPLICATE_DESCRIPTION_THRESHOLD
+
+
+def deduplicate_repositories(repositories):
+    """Keep one strongest representative for each apparent cross-owner project clone."""
+    selected = []
+    # Strongest candidates are considered first, so a weaker clone cannot displace them.
+    ranked = sorted(
+        repositories,
+        key=lambda repo: (
+            -repo.get("stars", 0),
+            -repo.get("forks", 0),
+            -repo.get("watchers", 0),
+            repo.get("pushed_at", ""),
+            repo.get("id", 0),
+        ),
+        reverse=False,
+    )
+    for repo in ranked:
+        if not any(_same_project(repo, kept) for kept in selected):
+            selected.append(repo)
+    return selected
+
+
 def discover(day, previous=(), recent_editions=()):
-    """Return up to 20 candidates, excluding the previous picks and recent editions."""
+    """Return up to 20 unique projects, excluding previous picks and recent editions."""
     excluded_ids, excluded_names = _identity_sets([previous, *recent_editions])
     start = day - timedelta(days=29)
     repos = {}
@@ -74,12 +115,20 @@ def discover(day, previous=(), recent_editions=()):
                     repos.setdefault(item["id"], dict(
                         id=item["id"], name=full_name, url=item["html_url"],
                         description=item["description"] or "", created=created,
-                        stars=item["stargazers_count"], category=topic,
+                        stars=item["stargazers_count"], forks=item.get("forks_count", 0),
+                        watchers=item.get("watchers_count", 0),
+                        pushed_at=item.get("pushed_at", ""), category=topic,
                     ))
             if len(items) < 100:
                 break
 
-    ranked = sorted(repos.values(), key=lambda repo: (-repo["stars"], repo["id"]))
+    unique = deduplicate_repositories(repos.values())
+    ranked = sorted(unique, key=lambda repo: (-repo["stars"], -repo["forks"], repo["id"]))
+    # Keep the published schema compact; quality signals are used only for selection.
+    for repo in ranked:
+        repo.pop("forks", None)
+        repo.pop("watchers", None)
+        repo.pop("pushed_at", None)
     return ranked[:20]
 
 
