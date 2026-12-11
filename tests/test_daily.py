@@ -42,3 +42,26 @@ class RecentRankingTests(unittest.TestCase):
         self.assertNotIn(25, [repo["id"] for repo in repos])
         self.assertNotIn(23, [repo["id"] for repo in repos])
         self.assertEqual(len(repos), 20)
+
+    def test_cross_owner_clones_keep_highest_starred_repository(self):
+        items = [
+            dict(id=1, full_name="owner-a/Gemini-Config-Checker-", html_url="https://github.com/owner-a/Gemini-Config-Checker-",
+                 description="Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini",
+                 created_at="2026-11-27", stargazers_count=252, forks_count=10, watchers_count=20, pushed_at="2026-11-27T00:00:00Z"),
+            dict(id=2, full_name="owner-b/Gemini-Config-Checker-", html_url="https://github.com/owner-b/Gemini-Config-Checker-",
+                 description="Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini",
+                 created_at="2026-11-27", stargazers_count=254, forks_count=9, watchers_count=19, pushed_at="2026-11-27T00:00:00Z"),
+            dict(id=3, full_name="owner-c/Unrelated-Project", html_url="https://github.com/owner-c/Unrelated-Project",
+                 description="A different AI tool", created_at="2026-11-27", stargazers_count=100, forks_count=2, watchers_count=3, pushed_at="2026-11-27T00:00:00Z"),
+        ]
+        with patch.object(collect, "api", return_value={"items": items, "incomplete_results": False}):
+            repos = collect.discover(date(2026, 11, 28))
+        self.assertEqual([repo["id"] for repo in repos], [2, 3])
+        self.assertEqual(repos[0]["name"], "owner-b/Gemini-Config-Checker-")
+
+    def test_different_projects_with_same_slug_but_different_descriptions_are_kept(self):
+        repos = [
+            {"id": 1, "name": "owner-a/agent-kit", "description": "A toolkit for building autonomous coding agents", "stars": 100},
+            {"id": 2, "name": "owner-b/agent-kit", "description": "A collection of AI agent evaluation datasets", "stars": 90},
+        ]
+        self.assertEqual(len(collect.deduplicate_repositories(repos)), 2)
