@@ -12,7 +12,7 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1] / "data"
 TOPICS = ["llm", "ai-agents", "rag", "machine-learning", "generative-ai", "computer-vision"]
-PAGES_PER_TOPIC = 3
+PAGES_PER_TOPIC = 10  # GitHub Search API allows up to 1,000 results per query
 NO_REPEAT_DAYS = 7
 DUPLICATE_DESCRIPTION_THRESHOLD = 0.88
 
@@ -137,7 +137,10 @@ def main():
     day = now.date()
     path = ROOT / "editions" / f"{day}.json"
     if path.exists():
-        return
+        existing = json.loads(path.read_text())
+        if len(existing.get("repos", [])) >= 20:
+            return
+        # Repair an under-filled edition after deduplication by searching a deeper candidate pool.
 
     edition_files = sorted(
         p for p in path.parent.glob("*.json")
