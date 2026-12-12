@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-12",
+  "observed": "2026-12-12T10:14:46.319459+00:00",
+  "start": "2026-11-13",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1479797392,
+      "name": "seeARMS/keystone",
+      "url": "https://github.com/seeARMS/keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+      "created": "2026-12-01",
+      "stars": 1476,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1479105237,
+      "name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+      "created": "2026-12-01",
+      "stars": 709,
+      "category": "llm"
+    },
+    {
+      "id": 1467276066,
+      "name": "wzc520pyfm/open-intelligent-ui",
+      "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+      "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+      "created": "2026-11-22",
+      "stars": 637,
+      "category": "llm"
+    },
+    {
+      "id": 1468954515,
+      "name": "CybeDefend/cybedefend",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+      "created": "2026-11-23",
+      "stars": 546,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1493205784,
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "created": "2026-12-11",
+      "stars": 513,
+      "category": "llm"
+    },
+    {
+      "id": 1472325109,
+      "name": "sherwinvishesh/Intelligent-Model-Router",
+      "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+      "description": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+      "created": "2026-11-25",
+      "stars": 331,
+      "category": "llm"
+    },
+    {
+      "id": 1468507631,
+      "name": "enwove/flyx",
+      "url": "https://github.com/enwove/flyx",
+      "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+      "created": "2026-11-23",
+      "stars": 295,
+      "category": "llm"
+    },
+    {
+      "id": 1461289442,
+      "name": "phil-haderer/pxc",
+      "url": "https://github.com/phil-haderer/pxc",
+      "description": "Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local AI models through ComfyUI. Results arrive as new layers. Windows, Linux and now also on macOS (beta)",
+      "created": "2026-11-17",
+      "stars": 290,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1474398429,
+      "name": "CodeGeek04/agent-desktop-fleet",
+      "url": "https://github.com/CodeGeek04/agent-desktop-fleet",
+      "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "created": "2026-11-27",
+      "stars": 270,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1459020291,
+      "name": "WireProvostPucker/Gemini-Config-Checker-",
+      "url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 253,
+      "category": "llm"
+    },
+    {
+      "id": 1461695121,
+      "name": "ccarter01011/traxagent-claude-plugin",
+      "url": "https://github.com/ccarter01011/traxagent-claude-plugin",
+      "description": "Ask Claude, ChatGPT, Claude Code, Cursor or VS Code who spent your AI budget and what to fix. TraxAgent's read-only MCP server and Claude Code plugin.",
+      "created": "2026-11-17",
+      "stars": 248,
+      "category": "llm"
+    },
+    {
+      "id": 1457330625,
+      "name": "therandomsecurityguy/signet",
+      "url": "https://github.com/therandomsecurityguy/signet",
+      "description": "The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.",
+      "created": "2026-11-14",
+      "stars": 231,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1493090724,
+      "name": "MANMAY01-bug/local-llm-chat-ui",
+      "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+      "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+      "created": "2026-12-11",
+      "stars": 223,
+      "category": "llm"
+    },
+    {
+      "id": 1480483702,
+      "name": "0xff-ai/ael",
+      "url": "https://github.com/0xff-ai/ael",
+      "description": "An open, machine-checked representation of a repository's intent, architecture, behavior, and reasoning, bound to source code.",
+      "created": "2026-12-02",
+      "stars": 198,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1488541806,
+      "name": "bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "created": "2026-12-08",
+      "stars": 191,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1488728964,
+      "name": "AFangTeam/TriBody-Agents",
+      "url": "https://github.com/AFangTeam/TriBody-Agents",
+      "description": "免系统权限的三体多 Agent 协同网页监工台（PWA）与 3D 星盘视觉系统。Zero-permission three-body multi-agent cockpit & 3D orbital HUD.",
+      "created": "2026-12-08",
+      "stars": 187,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1471253017,
+      "name": "White-YC/pixelmatte",
+      "url": "https://github.com/White-YC/pixelmatte",
+      "description": "Official repository of \"High-Fidelity Image Matting with Pixel-Space Diffusion Transformers\"",
+      "created": "2026-11-25",
+      "stars": 186,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1472449381,
+      "name": "matheusmongarde/central",
+      "url": "https://github.com/matheusmongarde/central",
+      "description": "Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer, Google Maps e API para o seu agente. Aberto e grátis. Roda no seu PC, VPS ou Vercel.",
+      "created": "2026-11-25",
+      "stars": 182,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1463274015,
+      "name": "eladlaor/hallucinations-math-lab",
+      "url": "https://github.com/eladlaor/hallucinations-math-lab",
+      "description": "A research playground: evaluating entropy based methods for hallucination detection in open-weight language models",
+      "created": "2026-11-18",
+      "stars": 180,
+      "category": "llm"
+    },
+    {
+      "id": 1456329059,
+      "name": "omnimux-ai/omnimux-client",
+      "url": "https://github.com/omnimux-ai/omnimux-client",
+      "description": "Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。",
+      "created": "2026-11-13",
+      "stars": 178,
+      "category": "ai-agents"
+    }
+  ]
+}
