@@ -1,0 +1,189 @@
+{
+  "fresh_picks": true,
+  "date": "2026-12-13",
+  "observed": "2026-12-13T08:05:23.601673+00:00",
+  "start": "2026-11-14",
+  "no_repeat_days": 7,
+  "repos": [
+    {
+      "id": 1471739272,
+      "name": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "created": "2026-11-25",
+      "stars": 584,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1485352195,
+      "name": "gogoymh/ontology-anything",
+      "url": "https://github.com/gogoymh/ontology-anything",
+      "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+      "created": "2026-12-06",
+      "stars": 425,
+      "category": "llm"
+    },
+    {
+      "id": 1457536223,
+      "name": "TobyWang1996/animon",
+      "url": "https://github.com/TobyWang1996/animon",
+      "description": "A character-based AI companion prototype with local memory and optional voice interaction.",
+      "created": "2026-11-14",
+      "stars": 335,
+      "category": "llm"
+    },
+    {
+      "id": 1459018163,
+      "name": "Visionbeyondtrack/Gemini-Config-Checker-",
+      "url": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) ",
+      "created": "2026-11-15",
+      "stars": 252,
+      "category": "llm"
+    },
+    {
+      "id": 1458598768,
+      "name": "agenticslabs-xyz/lurensic",
+      "url": "https://github.com/agenticslabs-xyz/lurensic",
+      "description": "Deception-based defence against AI-driven attacks",
+      "created": "2026-11-15",
+      "stars": 243,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1491841987,
+      "name": "51bodila/jailbreak-ai",
+      "url": "https://github.com/51bodila/jailbreak-ai",
+      "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+      "created": "2026-12-10",
+      "stars": 234,
+      "category": "llm"
+    },
+    {
+      "id": 1458091044,
+      "name": "topapothecarycanal/ai--manus2.0",
+      "url": "https://github.com/topapothecarycanal/ai--manus2.0",
+      "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment.",
+      "created": "2026-11-14",
+      "stars": 220,
+      "category": "llm"
+    },
+    {
+      "id": 1468070724,
+      "name": "Kiteretsu77/CodecOPSD",
+      "url": "https://github.com/Kiteretsu77/CodecOPSD",
+      "description": "Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image & more",
+      "created": "2026-11-22",
+      "stars": 181,
+      "category": "generative-ai"
+    },
+    {
+      "id": 1485602974,
+      "name": "Eas00000n/persona-loop",
+      "url": "https://github.com/Eas00000n/persona-loop",
+      "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
+      "created": "2026-12-06",
+      "stars": 179,
+      "category": "llm"
+    },
+    {
+      "id": 1474993291,
+      "name": "capture0x/redwitness",
+      "url": "https://github.com/capture0x/redwitness",
+      "description": "AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.",
+      "created": "2026-11-27",
+      "stars": 178,
+      "category": "llm"
+    },
+    {
+      "id": 1468454330,
+      "name": "itsflownium/mercury-hermes-rust-rewrite",
+      "url": "https://github.com/itsflownium/mercury-hermes-rust-rewrite",
+      "description": "Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.",
+      "created": "2026-11-23",
+      "stars": 178,
+      "category": "llm"
+    },
+    {
+      "id": 1475977492,
+      "name": "shifulegend/claude-ready",
+      "url": "https://github.com/shifulegend/claude-ready",
+      "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+      "created": "2026-11-28",
+      "stars": 178,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1488545602,
+      "name": "EH-bitcoin/true-story-video",
+      "url": "https://github.com/EH-bitcoin/true-story-video",
+      "description": "An agent skill for turning primary sources into short documentaries. Includes a playable example and a local FFmpeg reviewer.",
+      "created": "2026-12-08",
+      "stars": 175,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1470495599,
+      "name": "swarmcns/swarmcns",
+      "url": "https://github.com/swarmcns/swarmcns",
+      "description": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.",
+      "created": "2026-11-24",
+      "stars": 174,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1466046072,
+      "name": "renjiegod/godbot",
+      "url": "https://github.com/renjiegod/godbot",
+      "description": "Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions.",
+      "created": "2026-11-21",
+      "stars": 174,
+      "category": "ai-agents"
+    },
+    {
+      "id": 1480385446,
+      "name": "NandhaKishorM/sthiti",
+      "url": "https://github.com/NandhaKishorM/sthiti",
+      "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+      "created": "2026-12-02",
+      "stars": 172,
+      "category": "llm"
+    },
+    {
+      "id": 1484351602,
+      "name": "Oiltheexemplify/ai-crypto-signals",
+      "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+      "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+      "created": "2026-12-05",
+      "stars": 171,
+      "category": "machine-learning"
+    },
+    {
+      "id": 1487684989,
+      "name": "dyfcalid/code-any-shape",
+      "url": "https://github.com/dyfcalid/code-any-shape",
+      "description": "✏️ Code Any Shape: one image in, an editable 3D program out. A 4B vision-language model that writes GeoFunc programs (executed in Blender) in a single forward pass. ",
+      "created": "2026-12-07",
+      "stars": 170,
+      "category": "computer-vision"
+    },
+    {
+      "id": 1469172784,
+      "name": "duzhenxun/pop-agent",
+      "url": "https://github.com/duzhenxun/pop-agent",
+      "description": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account.",
+      "created": "2026-11-23",
+      "stars": 168,
+      "category": "llm"
+    },
+    {
+      "id": 1462862317,
+      "name": "20235106-huynk/rosettex",
+      "url": "https://github.com/20235106-huynk/rosettex",
+      "description": "Translate scientific papers (TeX source or born-digital PDF) into 19+ languages with the paper's own layout - a CLI, MCP server and Agent Skill for AI coding agents",
+      "created": "2026-11-18",
+      "stars": 167,
+      "category": "ai-agents"
+    }
+  ]
+}
