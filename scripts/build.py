@@ -4,7 +4,10 @@ from datetime import datetime
 from html import escape
 from pathlib import Path
 
-from scripts.mongo_store import from_environment, get_editions
+try:
+    from scripts.mongo_store import from_environment, get_editions
+except ModuleNotFoundError:
+    from mongo_store import from_environment, get_editions
 
 PROJECT = Path(__file__).resolve().parents[1]
 

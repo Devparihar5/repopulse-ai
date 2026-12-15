@@ -9,7 +9,10 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from scripts.mongo_store import from_environment, get_edition, get_recent_editions, upsert_edition
+try:
+    from scripts.mongo_store import from_environment, get_edition, get_recent_editions, upsert_edition
+except ModuleNotFoundError:
+    from mongo_store import from_environment, get_edition, get_recent_editions, upsert_edition
 
 TOPICS = ["llm", "ai-agents", "rag", "machine-learning", "generative-ai", "computer-vision"]
 PAGES_PER_TOPIC = 10  # GitHub Search API allows up to 1,000 results per query
