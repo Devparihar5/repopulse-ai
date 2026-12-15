@@ -22,6 +22,21 @@ jobs:
       - name: Install MongoDB dependency
         run: python -m pip install -r requirements.txt
 
+      - name: Verify MongoDB URI
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+        run: |
+          python - <<'PY'
+          import os
+          import re
+
+          uri = os.environ["MONGODB_URI"]
+          match = re.search(r"@([^/?]+)", uri)
+          if not match:
+              raise SystemExit("MONGODB_URI is missing a valid MongoDB host")
+          print("MongoDB host is configured")
+          PY
+
       - run: python -m unittest discover -s tests
 
       - name: Build website
