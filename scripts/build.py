@@ -1,19 +1,16 @@
-"""Build portable, server-rendered HTML from frozen JSON editions."""
-import json
+"""Build portable, server-rendered HTML from MongoDB editions."""
 import shutil
 from datetime import datetime
 from html import escape
 from pathlib import Path
+
+from scripts.mongo_store import from_environment, get_editions
 
 PROJECT = Path(__file__).resolve().parents[1]
 
 
 PAGE_STYLES = (PROJECT / "web/style.css").read_text()
 THEME_SCRIPT = (PROJECT / "web/theme.js").read_text()
-
-
-def read(path):
-    return json.loads(path.read_text())
 
 
 def stamp(value):
@@ -61,18 +58,27 @@ def render(edition, dates, prefix):
 </main></body></html>"""
 
 
-def build(data, output):
+def build(output):
+    mongo = from_environment()
+    if not mongo:
+        raise RuntimeError("MONGODB_URI is required to build the website")
+
+    client, collection = mongo
+    try:
+        editions = get_editions(collection)
+    finally:
+        client.close()
+
     output.mkdir(parents=True, exist_ok=True)
     shutil.copy(PROJECT / "web/style.css", output)
-    editions = sorted((data / "editions").glob("*.json"), reverse=True)
-    dates = [p.stem for p in editions]
-    current = read(editions[0]) if editions else None
+    dates = [edition["date"] for edition in editions]
+    current = editions[0] if editions else None
     (output / "index.html").write_text(render(current, dates, "./"))
-    for path in editions:
-        folder = output / "editions" / path.stem
+    for edition in editions:
+        folder = output / "editions" / edition["date"]
         folder.mkdir(parents=True, exist_ok=True)
-        (folder / "index.html").write_text(render(read(path), dates, "../../"))
+        (folder / "index.html").write_text(render(edition, dates, "../../"))
 
 
 if __name__ == "__main__":
-    build(PROJECT / "data", PROJECT / "dist")
+    build(PROJECT / "dist")

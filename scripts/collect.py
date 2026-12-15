@@ -5,12 +5,12 @@ import re
 import time
 from difflib import SequenceMatcher
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-ROOT = Path(__file__).resolve().parents[1] / "data"
+from scripts.mongo_store import from_environment, get_edition, get_recent_editions, upsert_edition
+
 TOPICS = ["llm", "ai-agents", "rag", "machine-learning", "generative-ai", "computer-vision"]
 PAGES_PER_TOPIC = 10  # GitHub Search API allows up to 1,000 results per query
 NO_REPEAT_DAYS = 7
@@ -135,27 +135,25 @@ def discover(day, previous=(), recent_editions=()):
 def main():
     now = datetime.now(timezone.utc)
     day = now.date()
-    path = ROOT / "editions" / f"{day}.json"
-    if path.exists():
-        existing = json.loads(path.read_text())
-        if len(existing.get("repos", [])) >= 20:
+    mongo = from_environment()
+    if not mongo:
+        raise RuntimeError("MONGODB_URI is required to collect daily editions")
+
+    client, collection = mongo
+    try:
+        existing = get_edition(collection, day)
+        if existing and len(existing.get("repos", [])) >= 20:
             return
-        # Repair an under-filled edition after deduplication by searching a deeper candidate pool.
+        recent_editions = get_recent_editions(collection, day, NO_REPEAT_DAYS)
+        repos = discover(day, recent_editions=recent_editions)
+        if not repos:
+            raise RuntimeError("No eligible repositories found after applying the 7-day no-repeat window")
 
-    edition_files = sorted(
-        p for p in path.parent.glob("*.json")
-        if str(day - timedelta(days=NO_REPEAT_DAYS)) <= p.stem < str(day)
-    )
-    recent_editions = [json.loads(p.read_text())["repos"] for p in edition_files]
-    repos = discover(day, recent_editions=recent_editions)
-    if not repos:
-        raise RuntimeError("No eligible repositories found after applying the 7-day no-repeat window")
-
-    edition = dict(fresh_picks=True, date=str(day), observed=now.isoformat(),
-                   start=str(day - timedelta(days=29)), no_repeat_days=NO_REPEAT_DAYS, repos=repos)
-    tmp = path.with_suffix(".tmp")
-    tmp.write_text(json.dumps(edition, ensure_ascii=False, indent=2) + "\n")
-    tmp.replace(path)
+        edition = dict(fresh_picks=True, date=str(day), observed=now.isoformat(),
+                       start=str(day - timedelta(days=29)), no_repeat_days=NO_REPEAT_DAYS, repos=repos)
+        upsert_edition(collection, edition)
+    finally:
+        client.close()
 
 
 if __name__ == "__main__":

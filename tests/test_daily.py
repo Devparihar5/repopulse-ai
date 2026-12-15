@@ -3,7 +3,7 @@ from datetime import date
 from unittest.mock import patch
 from urllib.parse import unquote_plus
 
-from scripts import build, collect
+from scripts import build, collect, mongo_store
 
 
 class RecentRankingTests(unittest.TestCase):
@@ -65,3 +65,22 @@ class RecentRankingTests(unittest.TestCase):
             {"id": 2, "name": "owner-b/agent-kit", "description": "A collection of AI agent evaluation datasets", "stars": 90},
         ]
         self.assertEqual(len(collect.deduplicate_repositories(repos)), 2)
+
+
+class MongoStoreTests(unittest.TestCase):
+    def test_upsert_edition_uses_date_as_id(self):
+        class FakeCollection:
+            def __init__(self):
+                self.replaced = None
+
+            def replace_one(self, query, document, upsert):
+                self.replaced = (query, document, upsert)
+
+        collection = FakeCollection()
+        edition = {"date": "2026-12-15", "repos": [{"id": 1}]}
+        mongo_store.upsert_edition(collection, edition)
+
+        self.assertEqual(
+            collection.replaced,
+            ({"_id": "2026-12-15"}, {"date": "2026-12-15", "_id": "2026-12-15", "repos": [{"id": 1}]}, True),
+        )
